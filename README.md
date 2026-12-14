@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="https://github.com/shaunak-jagtap/ScreamHard-downloads/releases/latest/download/ScreamHard.dmg"><img src="assets/hero.svg" width="100%" alt="Scream Hard: a meeting alert that escalates from five minutes out, to one minute, to start time"></a>
+<a href="https://github.com/shaunak-jagtap/ScreamHard-downloads/raw/main/ScreamHard.dmg"><img src="assets/hero.svg" width="100%" alt="Scream Hard: a meeting alert that escalates from five minutes out, to one minute, to start time"></a>
 
 <br>
 
-<a href="https://github.com/shaunak-jagtap/ScreamHard-downloads/releases/latest/download/ScreamHard.dmg"><img src="assets/download.svg" width="360" alt="Download Scream Hard for Mac"></a>
+<a href="https://github.com/shaunak-jagtap/ScreamHard-downloads/raw/main/ScreamHard.dmg"><img src="assets/download.svg" width="360" alt="Download Scream Hard for Mac"></a>
 
 **Free for life if you download it by 25 December.** After that it's $19.
 
@@ -83,10 +83,9 @@ Every rule about what to show and when lives in a pure, Foundation-only Swift co
 
 ## Install
 
-1. [Download ScreamHard.dmg](https://github.com/shaunak-jagtap/ScreamHard-downloads/releases/latest/download/ScreamHard.dmg) and drag **Scream Hard** into **Applications**.
-2. Open it. This first release isn't notarized by Apple yet, so macOS stops it the first time.
-3. Open **System Settings › Privacy & Security**, scroll down and choose **Open Anyway**. You only do this once.
-4. Look for the new icon in your menu bar. A 60-second demo plays every kind of alert before you connect anything.
+1. [Download ScreamHard.dmg](https://github.com/shaunak-jagtap/ScreamHard-downloads/raw/main/ScreamHard.dmg) and drag **Scream Hard** into **Applications**.
+2. Open it. It's signed with a Developer ID and notarized by Apple, so it opens like any other Mac app.
+3. Look for the new icon in your menu bar. A 60-second demo plays every kind of alert before you connect anything.
 
 <br>
 
