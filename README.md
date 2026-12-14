@@ -1,1 +1,139 @@
-# ScreamHard-downloads
+<div align="center">
+
+<a href="https://github.com/shaunak-jagtap/ScreamHard-downloads/releases/latest/download/ScreamHard.dmg"><img src="assets/hero.svg" width="100%" alt="Scream Hard: a meeting alert that escalates from five minutes out, to one minute, to start time"></a>
+
+<br>
+
+<a href="https://github.com/shaunak-jagtap/ScreamHard-downloads/releases/latest/download/ScreamHard.dmg"><img src="assets/download.svg" width="360" alt="Download Scream Hard for Mac"></a>
+
+**Free for life if you download it by 25 December.** After that it's $19.
+
+<sub>macOS 14 Sonoma or later · no account · no telemetry</sub>
+
+</div>
+
+<br>
+
+## You were going to get organised. Starting Monday.
+
+You have a calendar. You have reminders. You have 412 unread notifications, and you missed the standup anyway.
+
+Scream Hard doesn't ask you to become a better person. It lives in your menu bar, stays quiet while things are fine, and gets louder the longer you ignore it. Meetings, battery, Slack, builds and your own wandering attention, all from one small icon.
+
+<br>
+
+<img src="assets/battery.svg" width="100%" alt="Battery alerts escalate from 15 percent to a 1 percent lockdown and clear when you plug in">
+
+Nothing above 15%. A calm warning you can snooze at 15%. A louder one at 10%. At 5%, a looping siren with no snooze. At 1%, the whole screen. Plug in and everything clears at once.
+
+<br>
+
+<img src="assets/focus.svg" width="100%" alt="Focus Sprint roasts escalate through four levels, then a Receipt of Shame prints">
+
+Start a Focus Sprint and pick who keeps you honest: a fiery chef, a disappointed parent, a corporate consultant or a desktop gremlin. Wander off to YouTube and the roasts escalate through four levels. When the sprint ends, you get a receipt with your score and a verdict you'll want to screenshot.
+
+<br>
+
+<img src="assets/terminal.svg" width="100%" alt="A failed deploy command raises an alert, with the token in the command redacted">
+
+```sh
+scream -- swift test        # go make coffee, Scream Hard calls you back
+```
+
+Wrap any long command and walk away. Pass or fail, you hear about it the moment it finishes, and coding agents can ping you when they need approval. Tokens, passwords and API keys in the command are replaced with `[REDACTED]` before they ever reach an alert.
+
+<br>
+
+<img src="assets/themes.svg" width="100%" alt="Eight themes, from Afterglow to Zen Paper">
+
+<br>
+
+## Everything it watches
+
+| | |
+|---|---|
+| **Meetings** | A prep card at T−5 that hides itself, a countdown at T−1, a prompt you can't miss at T−0. One-click Join for Zoom, Meet, Teams, Webex, FaceTime, Whereby and Slack. |
+| **Battery** | Four stages from a gentle nudge to a full-screen lockdown, cleared the instant you plug in. |
+| **Slack** | Mentions, DMs, VIPs and urgent keywords, matched as whole words. Everything else stays quiet. |
+| **Terminal** | Finished builds, failed deploys and coding agents waiting on you, with secrets redacted. |
+| **Focus** | Sprints with four roasters, four escalation levels and a Receipt of Shame at the end. |
+| **Calls** | Offline and headset warnings before a meeting starts. |
+| **Audio Doctor** | Fixes stuck low sample rates and checks left and right channels. |
+| **Disk** | Clears only allowlisted caches: Xcode DerivedData, package caches, Trash and logs. |
+
+Silence or snooze anything with <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>S</kbd>, from any app.
+
+<br>
+
+## Private by design
+
+- **No telemetry.** Nothing about you leaves your Mac.
+- **Read-only calendar.** It looks 48 hours ahead and never changes an event. Titles, notes, attendees and links are never written to disk.
+- **Your Slack tokens stay in the macOS Keychain**, and Slack is optional.
+- **No Accessibility permission.** The global hotkey uses a public system API instead.
+- **Alerts never steal your keyboard.** Panels don't take focus, so you keep typing.
+
+<br>
+
+<img src="assets/architecture.svg" width="100%" alt="Signals from the calendar, power, Slack, the active app and terminal hooks flow into a pure Swift core that drives native panels, the menu bar, chimes and a hotkey">
+
+Every rule about what to show and when lives in a pure, Foundation-only Swift core that runs the same way in tests as on your Mac, so the alert you get at 9:59 is the one the tests already saw.
+
+<br>
+
+## Install
+
+1. [Download ScreamHard.dmg](https://github.com/shaunak-jagtap/ScreamHard-downloads/releases/latest/download/ScreamHard.dmg) and drag **Scream Hard** into **Applications**.
+2. Open it. This first release isn't notarized by Apple yet, so macOS stops it the first time.
+3. Open **System Settings › Privacy & Security**, scroll down and choose **Open Anyway**. You only do this once.
+4. Look for the new icon in your menu bar. A 60-second demo plays every kind of alert before you connect anything.
+
+<br>
+
+## Coming soon
+
+**iPhone · Android · Windows.** They're being built now and aren't available yet. The Mac comes first.
+
+<br>
+
+<details>
+<summary><b>Does it work when my Mac is asleep or the app is closed?</b></summary>
+<br>
+No. Like any Mac app, it can only alert you while it's running and the Mac is awake and unlocked. When you wake or unlock, it catches up and shows only what still matters.
+</details>
+
+<details>
+<summary><b>Will alerts show up when I share my screen?</b></summary>
+<br>
+They can, because they're normal windows. Meeting titles are hidden by default, and Presentation pause in the menu bar silences everything while you present.
+</details>
+
+<details>
+<summary><b>Will it get past Focus mode or mute?</b></summary>
+<br>
+No. It uses normal system sound, which is off by default, and it respects macOS Focus and mute.
+</details>
+
+<details>
+<summary><b>Do I have to connect Slack?</b></summary>
+<br>
+No, Slack is optional. If you connect it, your tokens stay in the macOS Keychain and the connection goes straight from your Mac to Slack.
+</details>
+
+<details>
+<summary><b>Is it really free?</b></summary>
+<br>
+Yes, until Christmas. Download it by 25 December and it's yours for life, with every feature. After that it costs $19.
+</details>
+
+<br>
+
+<div align="center">
+
+<sub>Every animation on this page is hand-written SVG. No GIFs, no video, no JavaScript.<br>Curious how? <a href="https://github.com/shaunak-jagtap/ScreamHard-downloads/issues/new">Ask me</a>.</sub>
+
+<br><br>
+
+<sub>Made by <a href="https://github.com/shaunak-jagtap">Shaunak Jagtap</a> · © 2026 · All rights reserved</sub>
+
+</div>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Scream Hard: staged meeting alerts escalating from five minutes out to start time">
+<title>Scream Hard: staged meeting alerts escalating from five minutes out to start time</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#F5F3FF}
+.m{font-family:'SF Mono',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace}
+.mu{fill:#B8B2D8}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 4.4s cubic-bezier(.2,.6,.3,1) infinite;opacity:0}
+@keyframes ring{0%{transform:scale(.3);opacity:0}10%{opacity:.9}100%{transform:scale(5.2);opacity:0}}
+.grid{animation:grid 2.4s linear infinite}
+@keyframes grid{to{transform:translateY(40px)}}
+.stage{opacity:0;animation:stage 9s infinite}
+.s1{animation-delay:3s}.s2{animation-delay:6s}
+@keyframes stage{0%{opacity:0;transform:translateY(14px)}5%,30%{opacity:1;transform:none}35%,100%{opacity:0;transform:translateY(-10px)}}
+.shake{animation:shake 9s infinite}
+@keyframes shake{0%,70%,80%,100%{transform:none}71%,73%,75%,77%{transform:translateX(-5px)}72%,74%,76%,78%{transform:translateX(5px)}}
+.icon{animation:pulse 4.4s infinite}
+@keyframes pulse{0%,100%{opacity:.75}8%{opacity:1}}
+.title{font-size:104px;font-weight:800;letter-spacing:-4px}
+.blink{animation:blink 1.2s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+</style>
+<defs>
+  <linearGradient id="hedge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#A87BFF" stop-opacity=".55"/><stop offset=".5" stop-color="#353059" stop-opacity=".4"/><stop offset="1" stop-color="#22F0FF" stop-opacity=".5"/>
+  </linearGradient>
+  <filter id="hgrain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .05 0"/>
+  </filter>
+  <filter id="hglow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <linearGradient id="hT" x1="0" x2="1"><stop offset="0" stop-color="#D7FF3A"/><stop offset=".55" stop-color="#22F0FF"/><stop offset="1" stop-color="#A87BFF"/></linearGradient>
+  <radialGradient id="hG1" cx="0" cy="0" r="1" gradientTransform="translate(905 330) scale(520)"><stop offset="0" stop-color="#FF3B5C" stop-opacity=".28"/><stop offset="1" stop-color="#FF3B5C" stop-opacity="0"/></radialGradient>
+  <radialGradient id="hG2" cx="0" cy="0" r="1" gradientTransform="translate(150 90) scale(560)"><stop offset="0" stop-color="#A87BFF" stop-opacity=".22"/><stop offset="1" stop-color="#A87BFF" stop-opacity="0"/></radialGradient>
+  <linearGradient id="hF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22F0FF" stop-opacity="0"/><stop offset="1" stop-color="#22F0FF" stop-opacity=".5"/></linearGradient>
+  <mask id="hM"><rect width="1280" height="640" fill="url(#hF)"/></mask>
+  <clipPath id="hcard"><rect width="1280" height="640" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#hcard)">
+<rect width="1280" height="640" fill="#07060D"/>
+
+<rect width="1280" height="640" fill="url(#hG2)"/>
+<rect width="1280" height="640" fill="url(#hG1)"/>
+<g mask="url(#hM)" stroke="#22F0FF" stroke-width="1" opacity=".6"><g class="grid"><line x1="220.0" y1="430" x2="-560" y2="700" /><line x1="248.0" y1="430" x2="-480" y2="700" /><line x1="276.0" y1="430" x2="-400" y2="700" /><line x1="304.0" y1="430" x2="-320" y2="700" /><line x1="332.0" y1="430" x2="-240" y2="700" /><line x1="360.0" y1="430" x2="-160" y2="700" /><line x1="388.0" y1="430" x2="-80" y2="700" /><line x1="416.0" y1="430" x2="0" y2="700" /><line x1="444.0" y1="430" x2="80" y2="700" /><line x1="472.0" y1="430" x2="160" y2="700" /><line x1="500.0" y1="430" x2="240" y2="700" /><line x1="528.0" y1="430" x2="320" y2="700" /><line x1="556.0" y1="430" x2="400" y2="700" /><line x1="584.0" y1="430" x2="480" y2="700" /><line x1="612.0" y1="430" x2="560" y2="700" /><line x1="640.0" y1="430" x2="640" y2="700" /><line x1="668.0" y1="430" x2="720" y2="700" /><line x1="696.0" y1="430" x2="800" y2="700" /><line x1="724.0" y1="430" x2="880" y2="700" /><line x1="752.0" y1="430" x2="960" y2="700" /><line x1="780.0" y1="430" x2="1040" y2="700" /><line x1="808.0" y1="430" x2="1120" y2="700" /><line x1="836.0" y1="430" x2="1200" y2="700" /><line x1="864.0" y1="430" x2="1280" y2="700" /><line x1="892.0" y1="430" x2="1360" y2="700" /><line x1="920.0" y1="430" x2="1440" y2="700" /><line x1="948.0" y1="430" x2="1520" y2="700" /><line x1="976.0" y1="430" x2="1600" y2="700" /><line x1="1004.0" y1="430" x2="1680" y2="700" /><line x1="1032.0" y1="430" x2="1760" y2="700" /><line x1="1060.0" y1="430" x2="1840" y2="700" /><line x1="-100" y1="430" x2="1380" y2="430"/><line x1="-100" y1="448" x2="1380" y2="448"/><line x1="-100" y1="472" x2="1380" y2="472"/><line x1="-100" y1="504" x2="1380" y2="504"/><line x1="-100" y1="546" x2="1380" y2="546"/><line x1="-100" y1="600" x2="1380" y2="600"/><line x1="-100" y1="668" x2="1380" y2="668"/></g></g>
+<g><circle class="ring" style="animation-delay:0.0s" cx="905" cy="330" r="60" fill="none" stroke="#D7FF3A" stroke-width="2"/><circle class="ring" style="animation-delay:1.1s" cx="905" cy="330" r="60" fill="none" stroke="#22F0FF" stroke-width="2"/><circle class="ring" style="animation-delay:2.2s" cx="905" cy="330" r="60" fill="none" stroke="#FF3B5C" stroke-width="2"/><circle class="ring" style="animation-delay:3.3000000000000003s" cx="905" cy="330" r="60" fill="none" stroke="#A87BFF" stroke-width="2"/></g>
+<!-- menu bar -->
+<rect x="0" y="0" width="1280" height="44" fill="#100E1C" opacity=".85"/>
+<line x1="0" y1="44" x2="1280" y2="44" stroke="#353059"/>
+<text x="32" y="28" font-size="15" font-weight="700">Xcode</text>
+<text x="96" y="28" font-size="15" class="mu">File   Edit   View   Product   Debug</text>
+<g class="icon" filter="url(#hglow)">
+  <rect x="1040" y="11" width="22" height="22" rx="6" fill="#D7FF3A"/>
+  <path d="M1045 22h2M1049 18v8M1053 15v14M1057 19v6" stroke="#07060D" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+<text x="1076" y="28" font-size="15" class="mu m">100%</text>
+<text x="1136" y="28" font-size="15" font-weight="600">Mon 9:55</text>
+<!-- title -->
+<text x="72" y="238" class="title" fill="url(#hT)" style="fill:url(#hT)">Scream</text>
+<text x="72" y="340" class="title" fill="url(#hT)" style="fill:url(#hT)">Hard<tspan style="fill:#D7FF3A" class="blink">_</tspan></text>
+<text x="76" y="400" font-size="25" font-weight="600">Your Mac speaks up</text>
+<text x="76" y="434" font-size="25" font-weight="600" class="mu">before your day goes wrong.</text>
+<g font-size="14" font-weight="600">
+  <rect x="76" y="476" width="134" height="34" rx="17" fill="none" stroke="#353059"/><text x="143" y="498" text-anchor="middle">macOS 14+</text>
+  <rect x="220" y="476" width="132" height="34" rx="17" fill="none" stroke="#353059"/><text x="286" y="498" text-anchor="middle">Swift 6 native</text>
+  <rect x="362" y="476" width="132" height="34" rx="17" fill="none" stroke="#353059"/><text x="428" y="498" text-anchor="middle">No telemetry</text>
+</g>
+<!-- staged meeting alert -->
+<g transform="translate(696 248)"><g class="shake">
+  <g class="stage s0">
+    <rect x="0" y="0" width="420" height="170" rx="22" fill="#100E1C" stroke="#22F0FF" stroke-opacity=".7" stroke-width="1.5"/>
+    <rect x="0" y="0" width="420" height="170" rx="22" fill="#22F0FF" opacity=".06"/>
+    <rect x="24" y="24" width="64" height="30" rx="15" fill="#22F0FF"/>
+    <text x="56" y="45" text-anchor="middle" font-size="15" font-weight="800" style="fill:#07060D">T−5</text>
+    <text x="104" y="45" font-size="14" class="mu">Meeting · Zoom</text>
+    <text x="24" y="92" font-size="25" font-weight="700">Design review in 5 minutes</text>
+    <text x="24" y="122" font-size="15" class="mu">Prep card · hides itself after 15 seconds</text>
+    
+  </g>
+  <g class="stage s1">
+    <rect x="0" y="0" width="420" height="170" rx="22" fill="#100E1C" stroke="#FFB020" stroke-opacity=".7" stroke-width="1.5"/>
+    <rect x="0" y="0" width="420" height="170" rx="22" fill="#FFB020" opacity=".06"/>
+    <rect x="24" y="24" width="64" height="30" rx="15" fill="#FFB020"/>
+    <text x="56" y="45" text-anchor="middle" font-size="15" font-weight="800" style="fill:#07060D">T−1</text>
+    <text x="104" y="45" font-size="14" class="mu">Meeting · Zoom</text>
+    <text x="24" y="92" font-size="25" font-weight="700">Design review in 1 minute</text>
+    <text x="24" y="122" font-size="15" class="mu">Countdown · stays until it starts</text>
+    <rect x="296" y="112" width="100" height="38" rx="19" fill="#FFB020"/><text x="346" y="137" text-anchor="middle" font-size="15" font-weight="700" style="fill:#07060D">Join</text>
+  </g>
+  <g class="stage s2">
+    <rect x="0" y="0" width="420" height="170" rx="22" fill="#100E1C" stroke="#FF3B5C" stroke-opacity=".7" stroke-width="1.5"/>
+    <rect x="0" y="0" width="420" height="170" rx="22" fill="#FF3B5C" opacity=".06"/>
+    <rect x="24" y="24" width="64" height="30" rx="15" fill="#FF3B5C"/>
+    <text x="56" y="45" text-anchor="middle" font-size="15" font-weight="800" style="fill:#07060D">T−0</text>
+    <text x="104" y="45" font-size="14" class="mu">Meeting · Zoom</text>
+    <text x="24" y="92" font-size="25" font-weight="700">Design review is starting</text>
+    <text x="24" y="122" font-size="15" class="mu">zoom.us link found in the invite</text>
+    <rect x="296" y="112" width="100" height="38" rx="19" fill="#FF3B5C"/><text x="346" y="137" text-anchor="middle" font-size="15" font-weight="700" style="fill:#07060D">Join</text>
+  </g></g></g>
+<g font-size="13" class="m" transform="translate(696 450)">
+  <text class="mu">one meeting · three stages · it gets louder as you ignore it</text>
+</g>
+
+<rect width="1280" height="640" filter="url(#hgrain)" opacity=".9"/>
+</g>
+<rect x=".75" y=".75" width="1278.5" height="638.5" rx="27.5" fill="none" stroke="url(#hedge)" stroke-width="1.5"/>
+</svg>

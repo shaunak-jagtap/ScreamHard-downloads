@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="600" viewBox="0 0 1280 600" role="img" aria-label="Focus Sprint roasts escalating from level one to four, then a printed Receipt of Shame">
+<title>Focus Sprint roasts escalating from level one to four, then a printed Receipt of Shame</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#F5F3FF}
+.m{font-family:'SF Mono',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace}
+.mu{fill:#B8B2D8}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.b0{animation:b0 14s infinite}@keyframes b0{0%,4%{opacity:0;transform:translate(64px,166px)}8%,92%{opacity:1;transform:translate(64px,150px)}97%,100%{opacity:0;transform:translate(64px,150px)}}
+.b1{animation:b1 14s infinite}@keyframes b1{0%,16%{opacity:0;transform:translate(64px,258px)}20%,92%{opacity:1;transform:translate(64px,242px)}97%,100%{opacity:0;transform:translate(64px,242px)}}
+.b2{animation:b2 14s infinite}@keyframes b2{0%,28%{opacity:0;transform:translate(64px,350px)}32%,92%{opacity:1;transform:translate(64px,334px)}97%,100%{opacity:0;transform:translate(64px,334px)}}
+.b3{animation:b3 14s infinite}@keyframes b3{0%,40%{opacity:0;transform:translate(64px,442px)}44%,92%{opacity:1;transform:translate(64px,426px)}97%,100%{opacity:0;transform:translate(64px,426px)}}
+
+.paper{animation:print 14s infinite}
+@keyframes print{0%,52%{transform:translateY(-410px)}74%,92%{transform:translateY(0)}97%,100%{transform:translateY(0);opacity:0}}
+.stamp{opacity:0;transform-box:fill-box;transform-origin:center;animation:stamp 14s infinite}
+@keyframes stamp{0%,76%{opacity:0;transform:rotate(-8deg) scale(2.2)}79%,92%{opacity:1;transform:rotate(-8deg) scale(1)}97%,100%{opacity:0}}
+.led{animation:led 1.4s infinite}@keyframes led{50%{opacity:.3}}
+</style>
+<defs>
+  <linearGradient id="redge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#A87BFF" stop-opacity=".55"/><stop offset=".5" stop-color="#353059" stop-opacity=".4"/><stop offset="1" stop-color="#22F0FF" stop-opacity=".5"/>
+  </linearGradient>
+  <filter id="rgrain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .05 0"/>
+  </filter>
+  <filter id="rglow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="rSlot"><rect x="820" y="164" width="400" height="430"/></clipPath>
+  <pattern id="rZig" width="20" height="12" patternUnits="userSpaceOnUse"><path d="M0 0 L10 12 L20 0 Z" fill="#F4EFE3"/></pattern>
+  <clipPath id="rcard"><rect width="1280" height="600" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#rcard)">
+<rect width="1280" height="600" fill="#07060D"/>
+
+<text x="64" y="70" font-size="14" class="m" style="fill:#A87BFF">FOCUS SPRINTS</text>
+<text x="64" y="108" font-size="34" font-weight="800">Drift off and get roasted. Finish and get a receipt.</text>
+<g>
+  <g class="bb b0" transform="translate(64 150)">
+    <rect width="620" height="78" rx="18" fill="#100E1C" stroke="#D7FF3A" stroke-opacity=".6"/>
+    <rect x="0" y="0" width="5" height="78" rx="2.5" fill="#D7FF3A"/>
+    <text x="22" y="24" font-size="12" class="m" style="fill:#D7FF3A">LEVEL 1 · GENTLE NUDGE</text>
+    <text x="22" y="47" font-size="16" font-weight="600">“bro really typed 3 characters, felt proud,</text>
+    <text x="22" y="67" font-size="16" font-weight="600">and teleported straight to YouTube”</text>
+  </g>
+  <g class="bb b1" transform="translate(64 242)">
+    <rect width="620" height="78" rx="18" fill="#100E1C" stroke="#FFB020" stroke-opacity=".6"/>
+    <rect x="0" y="0" width="5" height="78" rx="2.5" fill="#FFB020"/>
+    <text x="22" y="24" font-size="12" class="m" style="fill:#FFB020">LEVEL 2 · PASSIVE-AGGRESSIVE</text>
+    <text x="22" y="47" font-size="16" font-weight="600">“14 mins deep in YouTube while your compiler</text>
+    <text x="22" y="67" font-size="16" font-weight="600">is crying in the corner. tragic.”</text>
+  </g>
+  <g class="bb b2" transform="translate(64 334)">
+    <rect width="620" height="78" rx="18" fill="#100E1C" stroke="#FF8A3D" stroke-opacity=".6"/>
+    <rect x="0" y="0" width="5" height="78" rx="2.5" fill="#FF8A3D"/>
+    <text x="22" y="24" font-size="12" class="m" style="fill:#FF8A3D">LEVEL 3 · BRUTAL REALITY CHECK</text>
+    <text x="22" y="47" font-size="16" font-weight="600">“19 trips to Slack just to read &#x27;sounds good&#x27;,</text>
+    <text x="22" y="67" font-size="16" font-weight="600">close it immediately”</text>
+  </g>
+  <g class="bb b3" transform="translate(64 426)">
+    <rect width="620" height="78" rx="18" fill="#100E1C" stroke="#FF3B5C" stroke-opacity=".6"/>
+    <rect x="0" y="0" width="5" height="78" rx="2.5" fill="#FF3B5C"/>
+    <text x="22" y="24" font-size="12" class="m" style="fill:#FF3B5C">LEVEL 4 · INTERVENTION</text>
+    <text x="22" y="47" font-size="16" font-weight="600">“2am gremlin shift detected in Xcode.</text>
+    <text x="22" y="67" font-size="16" font-weight="600">whatever u write at 2:13 AM will haunt u tomorrow”</text>
+  </g></g>
+<!-- printer -->
+<rect x="804" y="144" width="432" height="28" rx="14" fill="#1A1730" stroke="#353059"/>
+<circle class="led" cx="1214" cy="158" r="5" fill="#D7FF3A"/>
+<g clip-path="url(#rSlot)">
+ <g class="paper">
+  <g transform="translate(840 164)">
+   <rect width="360" height="384" fill="#F4EFE3"/>
+   <rect y="384" width="360" height="12" fill="url(#rZig)"/>
+   <text x="180" y="44" text-anchor="middle" font-size="20" font-weight="900" class="m" style="fill:#14121A">RECEIPT OF SHAME</text>
+   <text x="180" y="70" text-anchor="middle" font-size="13" class="m" style="fill:#5A5566">Focus Sprint · 25 min</text>
+   <line x1="30" y1="96" x2="330" y2="96" stroke="#14121A" stroke-dasharray="4 4"/>
+   <text x="30" y="124" font-size="13" class="m" style="fill:#5A5566">ITEM</text><text x="330" y="124" text-anchor="end" font-size="13" class="m" style="fill:#5A5566">QTY</text>
+   <text x="30" y="150" font-size="15" class="m" style="fill:#2A2633">Focus score</text><text x="330" y="150" text-anchor="end" font-size="15" class="m" font-weight="700" style="fill:#14121A">36/100</text><text x="30" y="184" font-size="15" class="m" style="fill:#2A2633">Context switches</text><text x="330" y="184" text-anchor="end" font-size="15" class="m" font-weight="700" style="fill:#14121A">27</text><text x="30" y="218" font-size="15" class="m" style="fill:#2A2633">Roasts survived</text><text x="330" y="218" text-anchor="end" font-size="15" class="m" font-weight="700" style="fill:#14121A">4</text><text x="30" y="252" font-size="15" class="m" style="fill:#2A2633">Top distraction</text><text x="330" y="252" text-anchor="end" font-size="15" class="m" font-weight="700" style="fill:#14121A">YouTube</text>
+   <line x1="30" y1="270" x2="330" y2="270" stroke="#14121A" stroke-dasharray="4 4"/>
+   <text x="30" y="298" font-size="13" class="m" style="fill:#5A5566">VERDICT</text>
+   <g class="stamp"><rect x="40" y="312" width="280" height="54" rx="6" fill="none" stroke="#FF3B5C" stroke-width="4"/><text x="180" y="348" text-anchor="middle" font-size="24" font-weight="900" class="m" style="fill:#FF3B5C">ALT-TAB OLYMPIAN</text></g>
+  </g>
+ </g>
+</g>
+
+<rect width="1280" height="600" filter="url(#rgrain)" opacity=".9"/>
+</g>
+<rect x=".75" y=".75" width="1278.5" height="598.5" rx="27.5" fill="none" stroke="url(#redge)" stroke-width="1.5"/>
+</svg>

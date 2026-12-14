@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330" role="img" aria-label="The eight Scream Hard themes, from Afterglow to Zen Paper">
+<title>The eight Scream Hard themes, from Afterglow to Zen Paper</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#F5F3FF}
+.m{font-family:'SF Mono',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace}
+.mu{fill:#B8B2D8}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.tc{animation:tc 2.8s ease-in-out infinite}
+@keyframes tc{0%,100%{transform:translateY(8px)}50%{transform:translateY(-8px)}}
+.sweep{animation:sweep 8s linear infinite}
+@keyframes sweep{0%{transform:translateX(0)}100%{transform:translateX(1200px)}}
+</style>
+<defs>
+  <linearGradient id="thedge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#A87BFF" stop-opacity=".55"/><stop offset=".5" stop-color="#353059" stop-opacity=".4"/><stop offset="1" stop-color="#22F0FF" stop-opacity=".5"/>
+  </linearGradient>
+  <filter id="thgrain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .05 0"/>
+  </filter>
+  <filter id="thglow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <linearGradient id="thS" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <mask id="thM"><g fill="#fff"><rect x="48" y="120" width="134" height="160" rx="18"/><rect x="198" y="120" width="134" height="160" rx="18"/><rect x="348" y="120" width="134" height="160" rx="18"/><rect x="498" y="120" width="134" height="160" rx="18"/><rect x="648" y="120" width="134" height="160" rx="18"/><rect x="798" y="120" width="134" height="160" rx="18"/><rect x="948" y="120" width="134" height="160" rx="18"/><rect x="1098" y="120" width="134" height="160" rx="18"/></g></mask>
+  <clipPath id="thcard"><rect width="1280" height="330" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#thcard)">
+<rect width="1280" height="330" fill="#07060D"/>
+
+<text x="64" y="64" font-size="14" class="m" style="fill:#FFB020">8 HAND-TUNED THEMES</text>
+<text x="64" y="100" font-size="34" font-weight="800">Loud alerts, quiet design.</text>
+
+  <g transform="translate(48 120)"><g class="tc" style="animation-delay:0.00s">
+    <rect width="134" height="160" rx="18" fill="#07060D" stroke="#353059"/>
+    <rect x="12" y="14" width="110" height="54" rx="10" fill="#100E1C" stroke="#FF3B5C" stroke-opacity=".8"/>
+    <rect x="22" y="24" width="30" height="12" rx="6" fill="#FF3B5C"/>
+    <rect x="22" y="44" width="80" height="6" rx="3" fill="#F5F3FF"/>
+    <rect x="22" y="56" width="54" height="5" rx="2.5" fill="#B8B2D8"/>
+    <circle cx="26" cy="90" r="8" fill="#D7FF3A"/><circle cx="48" cy="90" r="8" fill="#22F0FF"/><circle cx="70" cy="90" r="8" fill="#FF3B5C"/>
+    <text x="14" y="128" font-size="13" font-weight="700" style="fill:#F5F3FF">Afterglow</text>
+    <text x="14" y="146" font-size="12" style="fill:#B8B2D8">theme</text>
+  </g></g>
+  <g transform="translate(198 120)"><g class="tc" style="animation-delay:0.35s">
+    <rect width="134" height="160" rx="18" fill="#09111A" stroke="#273B52"/>
+    <rect x="12" y="14" width="110" height="54" rx="10" fill="#101B27" stroke="#FF5A6E" stroke-opacity=".8"/>
+    <rect x="22" y="24" width="30" height="12" rx="6" fill="#FF5A6E"/>
+    <rect x="22" y="44" width="80" height="6" rx="3" fill="#ECF4FB"/>
+    <rect x="22" y="56" width="54" height="5" rx="2.5" fill="#99B2C9"/>
+    <circle cx="26" cy="90" r="8" fill="#6BE5B8"/><circle cx="48" cy="90" r="8" fill="#62D4EC"/><circle cx="70" cy="90" r="8" fill="#FF5A6E"/>
+    <text x="14" y="128" font-size="13" font-weight="700" style="fill:#ECF4FB">Nordic</text>
+    <text x="14" y="146" font-size="12" style="fill:#99B2C9">Twilight</text>
+  </g></g>
+  <g transform="translate(348 120)"><g class="tc" style="animation-delay:0.70s">
+    <rect width="134" height="160" rx="18" fill="#0B120F" stroke="#2C4036"/>
+    <rect x="12" y="14" width="110" height="54" rx="10" fill="#131E19" stroke="#F05E57" stroke-opacity=".8"/>
+    <rect x="22" y="24" width="30" height="12" rx="6" fill="#F05E57"/>
+    <rect x="22" y="44" width="80" height="6" rx="3" fill="#EFF5F0"/>
+    <rect x="22" y="56" width="54" height="5" rx="2.5" fill="#9FB5A8"/>
+    <circle cx="26" cy="90" r="8" fill="#8CD1A4"/><circle cx="48" cy="90" r="8" fill="#76C7C0"/><circle cx="70" cy="90" r="8" fill="#F05E57"/>
+    <text x="14" y="128" font-size="13" font-weight="700" style="fill:#EFF5F0">Muted</text>
+    <text x="14" y="146" font-size="12" style="fill:#9FB5A8">Sage</text>
+  </g></g>
+  <g transform="translate(498 120)"><g class="tc" style="animation-delay:1.05s">
+    <rect width="134" height="160" rx="18" fill="#120E0C" stroke="#42352D"/>
+    <rect x="12" y="14" width="110" height="54" rx="10" fill="#1C1613" stroke="#F25A52" stroke-opacity=".8"/>
+    <rect x="22" y="24" width="30" height="12" rx="6" fill="#F25A52"/>
+    <rect x="22" y="44" width="80" height="6" rx="3" fill="#F6EFE8"/>
+    <rect x="22" y="56" width="54" height="5" rx="2.5" fill="#BEADA0"/>
+    <circle cx="26" cy="90" r="8" fill="#D9C279"/><circle cx="48" cy="90" r="8" fill="#8CC5B8"/><circle cx="70" cy="90" r="8" fill="#F25A52"/>
+    <text x="14" y="128" font-size="13" font-weight="700" style="fill:#F6EFE8">Warm</text>
+    <text x="14" y="146" font-size="12" style="fill:#BEADA0">Espresso</text>
+  </g></g>
+  <g transform="translate(648 120)"><g class="tc" style="animation-delay:1.40s">
+    <rect width="134" height="160" rx="18" fill="#140E15" stroke="#49354F"/>
+    <rect x="12" y="14" width="110" height="54" rx="10" fill="#1F1622" stroke="#FF5D73" stroke-opacity=".8"/>
+    <rect x="22" y="24" width="30" height="12" rx="6" fill="#FF5D73"/>
+    <rect x="22" y="44" width="80" height="6" rx="3" fill="#FAF1F5"/>
+    <rect x="22" y="56" width="54" height="5" rx="2.5" fill="#C8B0C2"/>
+    <circle cx="26" cy="90" r="8" fill="#F8BD68"/><circle cx="48" cy="90" r="8" fill="#7DC7F7"/><circle cx="70" cy="90" r="8" fill="#FF5D73"/>
+    <text x="14" y="128" font-size="13" font-weight="700" style="fill:#FAF1F5">Golden</text>
+    <text x="14" y="146" font-size="12" style="fill:#C8B0C2">Hour</text>
+  </g></g>
+  <g transform="translate(798 120)"><g class="tc" style="animation-delay:1.75s">
+    <rect width="134" height="160" rx="18" fill="#100E1A" stroke="#3C365C"/>
+    <rect x="12" y="14" width="110" height="54" rx="10" fill="#191628" stroke="#F45B7B" stroke-opacity=".8"/>
+    <rect x="22" y="24" width="30" height="12" rx="6" fill="#F45B7B"/>
+    <rect x="22" y="44" width="80" height="6" rx="3" fill="#F5F2FF"/>
+    <rect x="22" y="56" width="54" height="5" rx="2.5" fill="#B9B2D9"/>
+    <circle cx="26" cy="90" r="8" fill="#8DE2BC"/><circle cx="48" cy="90" r="8" fill="#84D2F6"/><circle cx="70" cy="90" r="8" fill="#F45B7B"/>
+    <text x="14" y="128" font-size="13" font-weight="700" style="fill:#F5F2FF">Lavender</text>
+    <text x="14" y="146" font-size="12" style="fill:#B9B2D9">Mist</text>
+  </g></g>
+  <g transform="translate(948 120)"><g class="tc" style="animation-delay:2.10s">
+    <rect width="134" height="160" rx="18" fill="#0D0F12" stroke="#323842"/>
+    <rect x="12" y="14" width="110" height="54" rx="10" fill="#16191E" stroke="#F24B59" stroke-opacity=".8"/>
+    <rect x="22" y="24" width="30" height="12" rx="6" fill="#F24B59"/>
+    <rect x="22" y="44" width="80" height="6" rx="3" fill="#F2F4F8"/>
+    <rect x="22" y="56" width="54" height="5" rx="2.5" fill="#9BA3B0"/>
+    <circle cx="26" cy="90" r="8" fill="#E2E8F0"/><circle cx="48" cy="90" r="8" fill="#94B8D8"/><circle cx="70" cy="90" r="8" fill="#F24B59"/>
+    <text x="14" y="128" font-size="13" font-weight="700" style="fill:#F2F4F8">Monochrome</text>
+    <text x="14" y="146" font-size="12" style="fill:#9BA3B0">Slate</text>
+  </g></g>
+  <g transform="translate(1098 120)"><g class="tc" style="animation-delay:2.45s">
+    <rect width="134" height="160" rx="18" fill="#F3F0E8" stroke="#D8D1C2"/>
+    <rect x="12" y="14" width="110" height="54" rx="10" fill="#FCFBF7" stroke="#D6384B" stroke-opacity=".8"/>
+    <rect x="22" y="24" width="30" height="12" rx="6" fill="#D6384B"/>
+    <rect x="22" y="44" width="80" height="6" rx="3" fill="#1D221F"/>
+    <rect x="22" y="56" width="54" height="5" rx="2.5" fill="#5C635E"/>
+    <circle cx="26" cy="90" r="8" fill="#2E7D5B"/><circle cx="48" cy="90" r="8" fill="#1D788A"/><circle cx="70" cy="90" r="8" fill="#D6384B"/>
+    <text x="14" y="128" font-size="13" font-weight="700" style="fill:#1D221F">Zen</text>
+    <text x="14" y="146" font-size="12" style="fill:#5C635E">Paper</text>
+  </g></g>
+<g mask="url(#thM)"><g class="sweep"><rect x="-260" y="100" width="220" height="200" fill="url(#thS)" transform="skewX(-12)"/></g></g>
+
+<rect width="1280" height="330" filter="url(#thgrain)" opacity=".9"/>
+</g>
+<rect x=".75" y=".75" width="1278.5" height="328.5" rx="27.5" fill="none" stroke="url(#thedge)" stroke-width="1.5"/>
+</svg>
