@@ -6,19 +6,18 @@ text{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',In
 .mu{fill:#B8B2D8}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 
-.type{animation:type 10s infinite}
-@keyframes type{0%,5%{transform:scaleX(0);animation-timing-function:steps(40,end)}32%,100%{transform:scaleX(1)}}
-.type{transform-box:fill-box;transform-origin:left center}
+.cover{transform-box:fill-box;transform-origin:right center;transform:scaleX(0);animation:cover 10s infinite}
+@keyframes cover{0%,5%{transform:scaleX(1);animation-timing-function:steps(40,end)}32%,100%{transform:scaleX(0)}}
 .cur{animation:cur 10s infinite}
 @keyframes cur{0%,5%{transform:translateX(0);animation-timing-function:steps(40,end)}32%,100%{transform:translateX(456px)}}
 .blink{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
-.o1{opacity:0;animation:o1 10s infinite}@keyframes o1{0%,36%{opacity:0}37%,97%{opacity:1}100%{opacity:0}}
-.o2{opacity:0;animation:o2 10s infinite}@keyframes o2{0%,48%{opacity:0}49%,97%{opacity:1}100%{opacity:0}}
-.al{opacity:0;animation:al 10s infinite}
+.o1{animation:o1 10s infinite}@keyframes o1{0%,36%{opacity:0}37%,97%{opacity:1}100%{opacity:0}}
+.o2{animation:o2 10s infinite}@keyframes o2{0%,48%{opacity:0}49%,97%{opacity:1}100%{opacity:0}}
+.al{animation:al 10s infinite}
 @keyframes al{0%,52%{opacity:0;transform:translateX(60px)}57%,95%{opacity:1;transform:none}100%{opacity:0;transform:translateX(30px)}}
-.tok{animation:tok 10s infinite}
+.tok{opacity:0;animation:tok 10s infinite}
 @keyframes tok{0%,62%{opacity:1}66%,100%{opacity:0}}
-.red{opacity:0;animation:red 10s infinite}
+.red{animation:red 10s infinite}
 @keyframes red{0%,64%{opacity:0}68%,95%{opacity:1}100%{opacity:0}}
 .scan{opacity:0;animation:scan 10s infinite}
 @keyframes scan{0%,61%{opacity:0;transform:translateX(0)}62%{opacity:.9}67%{opacity:.9;transform:translateX(150px)}68%,100%{opacity:0}}
@@ -34,7 +33,6 @@ text{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',In
   <filter id="tglow" x="-50%" y="-50%" width="200%" height="200%">
     <feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
-  <clipPath id="tType"><rect class="type" x="110" y="150" width="460" height="34"/></clipPath>
   <radialGradient id="tG" cx="0" cy="0" r="1" gradientTransform="translate(1050 260) scale(420)"><stop offset="0" stop-color="#FF3B5C" stop-opacity=".2"/><stop offset="1" stop-color="#FF3B5C" stop-opacity="0"/></radialGradient>
   <clipPath id="tcard"><rect width="1280" height="460" rx="28"/></clipPath>
 </defs>
@@ -52,7 +50,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',In
 </g>
 <g font-size="19" class="m">
   <text x="88" y="208" style="fill:#D7FF3A">$</text>
-  <g clip-path="url(#tType)" transform="translate(22 0)"><text x="88" y="208">scream -- ./deploy.sh --token=ghp_8fK2xQ</text></g>
+  <text x="110" y="208">scream -- ./deploy.sh --token=ghp_8fK2xQ</text>
+  <rect class="cover" x="108" y="186" width="470" height="30" fill="#100E1C"/>
   <g class="cur"><rect class="blink" x="111" y="190" width="10" height="22" fill="#D7FF3A"/></g>
   <text x="88" y="250" class="mu o1">Uploading build...</text>
   <text x="88" y="286" class="o2" style="fill:#FF3B5C">error: health check failed</text>

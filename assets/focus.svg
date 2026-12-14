@@ -6,15 +6,15 @@ text{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',In
 .mu{fill:#B8B2D8}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 
-.b0{animation:b0 14s infinite}@keyframes b0{0%,4%{opacity:0;transform:translate(64px,166px)}8%,92%{opacity:1;transform:translate(64px,150px)}97%,100%{opacity:0;transform:translate(64px,150px)}}
-.b1{animation:b1 14s infinite}@keyframes b1{0%,16%{opacity:0;transform:translate(64px,258px)}20%,92%{opacity:1;transform:translate(64px,242px)}97%,100%{opacity:0;transform:translate(64px,242px)}}
-.b2{animation:b2 14s infinite}@keyframes b2{0%,28%{opacity:0;transform:translate(64px,350px)}32%,92%{opacity:1;transform:translate(64px,334px)}97%,100%{opacity:0;transform:translate(64px,334px)}}
-.b3{animation:b3 14s infinite}@keyframes b3{0%,40%{opacity:0;transform:translate(64px,442px)}44%,92%{opacity:1;transform:translate(64px,426px)}97%,100%{opacity:0;transform:translate(64px,426px)}}
+.b0{animation:b0 14s infinite}@keyframes b0{0%,4%{opacity:0;transform:translate(64px,166px)}8%,96%{opacity:1;transform:translate(64px,150px)}99%,100%{opacity:0;transform:translate(64px,150px)}}
+.b1{animation:b1 14s infinite}@keyframes b1{0%,16%{opacity:0;transform:translate(64px,258px)}20%,96%{opacity:1;transform:translate(64px,242px)}99%,100%{opacity:0;transform:translate(64px,242px)}}
+.b2{animation:b2 14s infinite}@keyframes b2{0%,28%{opacity:0;transform:translate(64px,350px)}32%,96%{opacity:1;transform:translate(64px,334px)}99%,100%{opacity:0;transform:translate(64px,334px)}}
+.b3{animation:b3 14s infinite}@keyframes b3{0%,40%{opacity:0;transform:translate(64px,442px)}44%,96%{opacity:1;transform:translate(64px,426px)}99%,100%{opacity:0;transform:translate(64px,426px)}}
 
 .paper{animation:print 14s infinite}
-@keyframes print{0%,52%{transform:translateY(-410px)}74%,92%{transform:translateY(0)}97%,100%{transform:translateY(0);opacity:0}}
-.stamp{opacity:0;transform-box:fill-box;transform-origin:center;animation:stamp 14s infinite}
-@keyframes stamp{0%,76%{opacity:0;transform:rotate(-8deg) scale(2.2)}79%,92%{opacity:1;transform:rotate(-8deg) scale(1)}97%,100%{opacity:0}}
+@keyframes print{0%,52%{transform:translateY(-410px)}74%,96%{transform:translateY(0);opacity:1}99%,100%{transform:translateY(0);opacity:0}}
+.stamp{transform-box:fill-box;transform-origin:center;animation:stamp 14s infinite}
+@keyframes stamp{0%,76%{opacity:0;transform:rotate(-8deg) scale(2.2)}79%,96%{opacity:1;transform:rotate(-8deg) scale(1)}99%,100%{opacity:0}}
 .led{animation:led 1.4s infinite}@keyframes led{50%{opacity:.3}}
 </style>
 <defs>
