@@ -650,8 +650,8 @@ footer{padding:28px max(5vw,16px) 40px;border-top:1px solid var(--ln);display:fl
 const SALE = {price: '$19', terms: 'One-time purchase', checkoutUrl: '',
   /* Free for life for anyone who downloads before this moment (end of Christmas Day, India time). */
   freeUntil: '2026-12-25T23:59:59+05:30',
-  /* Public link to ScreamHard.dmg. Empty means the download is not ready yet. */
-  downloadUrl: 'https://github.com/shaunak-jagtap/ScreamHard-downloads/raw/main/ScreamHard.dmg'};
+  /* Download link: counts the download (time only), then sends the browser to ScreamHard.dmg on GitHub. Empty means the download is not ready yet. */
+  downloadUrl: 'https://crddnzdffuchthohwbpc.supabase.co/functions/v1/screamhard-download?from=page'};
 
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;

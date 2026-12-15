@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="https://github.com/shaunak-jagtap/ScreamHard-downloads/raw/main/ScreamHard.dmg"><img src="assets/hero.svg" width="100%" alt="Scream Hard: a meeting alert that escalates from five minutes out, to one minute, to start time"></a>
+<a href="https://crddnzdffuchthohwbpc.supabase.co/functions/v1/screamhard-download?from=readme"><img src="assets/hero.svg" width="100%" alt="Scream Hard: a meeting alert that escalates from five minutes out, to one minute, to start time"></a>
 
 <br>
 
-<a href="https://github.com/shaunak-jagtap/ScreamHard-downloads/raw/main/ScreamHard.dmg"><img src="assets/download.svg" width="360" alt="Download Scream Hard for Mac"></a>
+<a href="https://crddnzdffuchthohwbpc.supabase.co/functions/v1/screamhard-download?from=readme"><img src="assets/download.svg" width="360" alt="Download Scream Hard for Mac"></a>
 
 **Free for life if you download it by 25 December.** After that it's $19.
 
@@ -67,7 +67,7 @@ Silence or snooze anything with <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>S</kbd>, from
 
 ## Private by design
 
-- **No telemetry.** Nothing about you leaves your Mac.
+- **No telemetry.** Nothing about you leaves your Mac. The download link only counts downloads, by time, and keeps nothing about who downloaded.
 - **Read-only calendar.** It looks 48 hours ahead and never changes an event. Titles, notes, attendees and links are never written to disk.
 - **Your Slack tokens stay in the macOS Keychain**, and Slack is optional.
 - **No Accessibility permission.** The global hotkey uses a public system API instead.
@@ -83,7 +83,7 @@ Every rule about what to show and when lives in a pure, Foundation-only Swift co
 
 ## Install
 
-1. [Download ScreamHard.dmg](https://github.com/shaunak-jagtap/ScreamHard-downloads/raw/main/ScreamHard.dmg) and drag **Scream Hard** into **Applications**.
+1. [Download ScreamHard.dmg](https://crddnzdffuchthohwbpc.supabase.co/functions/v1/screamhard-download?from=readme) and drag **Scream Hard** into **Applications**.
 2. Open it. It's signed with a Developer ID and notarized by Apple, so it opens like any other Mac app.
 3. Look for the new icon in your menu bar. A 60-second demo plays every kind of alert before you connect anything.
 
