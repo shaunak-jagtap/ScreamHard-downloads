@@ -40,6 +40,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .chip[aria-pressed=true]{background:var(--tx);color:var(--bg);border-color:var(--tx)}
 .card{background:var(--s1);border:1px solid var(--ln);border-radius:var(--r);padding:clamp(18px,2.4vw,28px)}
 .small{font-size:13px;color:var(--mu)}
+.reel{display:flex;justify-content:center}
+.reel video{width:min(100%,360px);aspect-ratio:9/16;border-radius:22px;border:1px solid var(--ln);background:#000;box-shadow:0 30px 80px -30px rgba(0,0,0,.8)}
 
 /* nav */
 .nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid color-mix(in srgb,var(--ln) 60%,transparent)}
@@ -366,6 +368,19 @@ footer{padding:28px max(5vw,16px) 40px;border-top:1px solid var(--ln);display:fl
       <div><b>One-click join</b><p>Zoom, Google Meet, Teams, Webex, FaceTime, Whereby and Slack links, with a chooser when there are several.</p></div>
       <div><b>Read-only calendar</b><p>Looks 48 hours ahead through your Mac's own calendars and never edits a thing.</p></div>
       <div><b>Private by default</b><p>Shows "Meeting starting" until you tap Reveal details, so a screen share stays clean.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="reel" style="background:var(--s1);border-block:1px solid var(--ln)">
+  <div class="wrap g2">
+    <div>
+      <h2>One morning at the desk, a minute long.</h2>
+      <p class="lede">A standup in five, a battery at zero and a full disk, all before 9:35. Watch how Scream Hard catches each one at five minutes, one minute and start time, and roasts you when the reels win.</p>
+      <p class="small" style="margin-top:14px">It plays muted. Turn the sound on in the player to hear it.</p>
+    </div>
+    <div class="reel">
+      <video src="reel.mp4" poster="reel-poster.jpg" controls muted autoplay loop playsinline preload="metadata" aria-label="Scream Hard promo reel: a morning at the desk where the app catches a standup, a dying battery and a full disk"></video>
     </div>
   </div>
 </section>

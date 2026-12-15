@@ -16,6 +16,16 @@
 
 <br>
 
+<div align="center">
+
+<a href="https://github.com/shaunak-jagtap/ScreamHard-downloads/blob/main/docs/reel.mp4"><img src="assets/reel.svg" width="300" alt="Play the 56-second Scream Hard reel: one morning at the desk"></a>
+
+<sub>One morning at the desk, a minute long. Tap to play.</sub>
+
+</div>
+
+<br>
+
 ## You were going to get organised. Starting Monday.
 
 You have a calendar. You have reminders. You have 412 unread notifications, and you missed the standup anyway.
