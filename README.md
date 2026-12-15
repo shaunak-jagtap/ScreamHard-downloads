@@ -89,6 +89,19 @@ Every rule about what to show and when lives in a pure, Foundation-only Swift co
 
 <br>
 
+## Set up
+
+The welcome flow takes about two minutes. Everything after step 2 is optional, and all of it lives in **Settings** (the gear in the menu bar, or <kbd>⌘</kbd> <kbd>,</kbd>).
+
+1. **Calendar:** press **Connect calendars**, choose **Allow Full Access** when macOS asks, then pick the calendars that count. Battery, Focus and Health alerts need no permission at all.
+2. **Extra guards:** leave the battery siren and call checks on, or switch them off, then press **Finish & activate Scream Hard**.
+3. **Terminal and coding agents:** in **Settings › Terminal**, turn on the local `screamhard://` hook. Press **Copy** next to the snippet you want and paste it where it says: `~/.zshrc` for zsh, `~/.claude/settings.json` for Claude Code, `~/.cursor/hooks.json` for Cursor. Open a new terminal tab, then run any command as `scream <your command>`.
+4. **Slack:** in **Settings › Slack**, paste your Slack app's token (`xapp-…`) and press **Connect Slack**. The steps for making that Slack app are right there on the screen. Tokens stay in your macOS Keychain.
+5. **Focus Sprints:** in **Settings › Focus**, press **Start 25m Sprint**. Drift off and the roasts begin, and finishing gets you the receipt.
+6. **Launch at login:** turn it on in **Settings › Privacy**. It's off by default.
+
+<br>
+
 ## Coming soon
 
 **iPhone · Android · Windows.** They're being built now and aren't available yet. The Mac comes first.
@@ -129,10 +142,10 @@ Yes, until Christmas. Download it by 25 December and it's yours for life, with e
 
 <div align="center">
 
-<sub>Every animation on this page is hand-written SVG. No GIFs, no video, no JavaScript.<br>Curious how? <a href="https://github.com/shaunak-jagtap/ScreamHard-downloads/issues/new">Ask me</a>.</sub>
+<sub>Every animation on this page is hand-written SVG. No GIFs, no video, no JavaScript.<br>Curious how? <a href="https://www.linkedin.com/in/shaunak-jagtap-ios">Ask me on LinkedIn</a>.</sub>
 
 <br><br>
 
-<sub>Made by <a href="https://github.com/shaunak-jagtap">Shaunak Jagtap</a> · © 2026 · All rights reserved</sub>
+<sub>Made by <a href="https://github.com/shaunak-jagtap">Shaunak Jagtap</a> · <a href="https://www.linkedin.com/in/shaunak-jagtap-ios">Connect on LinkedIn</a> · © 2026 · All rights reserved</sub>
 
 </div>
