@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scream Hard for Mac</title>
+<meta name="claude:search" content="A sales landing page for Scream Hard, a macOS menu-bar app that gives staged alerts for meetings, low battery, Slack pings, finished terminal jobs and drifting focus. Visitors play with live demos: an escalating meeting alert, a battery that gets louder as it drains, a roast generator, a terminal alert, an audio fixer, a disk cleaner and a theme switcher that recolours the page. Dark, futuristic look with a WebGL sound-wave hero, pricing and an FAQ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;
+--bg:#07060D;--s1:#100E1C;--s2:#1A1730;--ln:#353059;--tx:#F5F3FF;--mu:#B8B2D8;--sr:#FF3B5C;--vt:#D7FF3A;--cy:#22F0FF;--am:#FFB020;--pl:#A87BFF;
+--disp:'Unbounded',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,Menlo,monospace;--r:22px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 'Inter',system-ui,sans-serif;overflow-x:clip;transition:background .5s,color .5s;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg,canvas{max-width:100%}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.05;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(34px,5.2vw,58px)}
+h2{font-size:clamp(28px,3.6vw,46px);max-width:20ch}
+h3{font-size:19px;line-height:1.25;font-weight:500}
+p{margin:0}
+.mu{color:var(--mu)}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,120px);padding-left:max(5vw,16px);padding-right:max(5vw,16px);position:relative}
+.lede{font-size:18px;color:var(--mu);max-width:60ch;margin-top:18px}
+.g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:900px){.g2{grid-template-columns:minmax(0,1fr)}}
+button{font:inherit;color:inherit;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid var(--ln);background:var(--s2);font-weight:600;text-decoration:none;transition:transform .2s,background .2s,border-color .2s}
+.btn:hover{border-color:var(--mu)}
+.btn:active{transform:scale(.97)}
+.btn.hot{background:var(--vt);color:var(--bg);border-color:var(--vt)}
+.btn.hot:hover{filter:brightness(1.06)}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--ln);background:transparent;font-size:15px;color:var(--mu);transition:all .2s}
+.chip[aria-pressed=true]{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.card{background:var(--s1);border:1px solid var(--ln);border-radius:var(--r);padding:clamp(18px,2.4vw,28px)}
+.small{font-size:13px;color:var(--mu)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid color-mix(in srgb,var(--ln) 60%,transparent)}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--disp);font-weight:700;font-size:17px;text-decoration:none;flex:none}
+.logo svg{width:30px;height:30px}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.links::-webkit-scrollbar{display:none}
+.links a{flex:none;text-decoration:none;color:var(--mu);font-size:14px;padding:10px 12px;border-radius:10px}
+.links a:hover{color:var(--tx)}
+.nav .btn{min-height:44px;flex:none}
+#prog{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--cy),var(--vt),var(--am),var(--sr));z-index:60}
+@media(max-width:720px){.links{display:none}.nav{justify-content:space-between}}
+
+/* hero */
+.hero{min-height:min(920px,calc(100svh - 64px));display:flex;align-items:center;overflow:hidden;isolation:isolate}
+#fx{position:absolute;inset:0;width:100%;height:100%;z-index:-1;display:block;background:radial-gradient(80% 70% at 70% 40%,color-mix(in srgb,var(--pl) 22%,transparent),transparent 70%),var(--bg)}
+.hero .g2{width:100%}
+.hero h1{max-width:13ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.meta{margin-top:22px;font-size:14px;color:var(--mu);display:flex;flex-wrap:wrap;gap:8px 18px}
+.meta span{display:inline-flex;align-items:center;gap:8px}
+.meta i{width:7px;height:7px;border-radius:50%;background:var(--vt);display:inline-block}
+
+/* mac mock */
+.mac{position:relative;border-radius:20px;border:1px solid color-mix(in srgb,var(--tx) 18%,transparent);background:color-mix(in srgb,var(--s1) 70%,transparent);box-shadow:0 40px 120px -40px color-mix(in srgb,var(--pl) 55%,transparent),inset 0 1px 0 color-mix(in srgb,var(--tx) 12%,transparent);overflow:hidden;aspect-ratio:16/11;transition:transform .2s}
+.mbar{display:flex;align-items:center;gap:14px;height:34px;padding:0 14px;font-size:12.5px;background:color-mix(in srgb,var(--bg) 70%,transparent);border-bottom:1px solid color-mix(in srgb,var(--tx) 8%,transparent)}
+.mbar .sp{flex:1}
+.mbar b{font-weight:600}
+.mbell{display:inline-flex;align-items:center;gap:6px;color:var(--vt);font-weight:600}
+.mbell svg{width:15px;height:15px}
+.desk{position:absolute;inset:34px 0 0 0;padding:clamp(14px,3vw,26px)}
+.win{position:absolute;left:6%;top:18%;width:58%;height:58%;border-radius:12px;background:color-mix(in srgb,var(--s2) 75%,transparent);border:1px solid color-mix(in srgb,var(--tx) 8%,transparent);padding:14px}
+.win i{display:block;height:8px;border-radius:4px;background:color-mix(in srgb,var(--tx) 10%,transparent);margin:10px 0}
+.win i:nth-child(2){width:70%}.win i:nth-child(3){width:85%}.win i:nth-child(4){width:40%}
+.dots{display:flex;gap:6px}.dots b{width:9px;height:9px;border-radius:50%;background:color-mix(in srgb,var(--tx) 20%,transparent)}
+.panel{position:absolute;right:clamp(10px,3%,22px);top:clamp(10px,4%,24px);width:min(300px,62%);border-radius:16px;padding:14px 16px 16px;background:color-mix(in srgb,var(--s1) 94%,transparent);border:1px solid var(--ln);box-shadow:0 20px 60px -20px #000;animation:pin .5s cubic-bezier(.2,.9,.2,1.2)}
+.panel.t0{left:50%;top:50%;right:auto;width:min(340px,84%);transform:translate(-50%,-50%);animation:pop .5s cubic-bezier(.2,.9,.2,1.15);border-color:var(--sr);box-shadow:0 0 0 1px var(--sr),0 0 60px -10px var(--sr)}
+@keyframes pin{from{opacity:0;transform:translateY(-14px) scale(.96)}}
+@keyframes pop{from{opacity:0;transform:translate(-50%,-46%) scale(.9)}}
+.ph{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--mu)}
+.ph .dot{width:8px;height:8px;border-radius:50%;background:var(--cy);box-shadow:0 0 12px var(--cy)}
+.t0 .ph .dot{background:var(--sr);box-shadow:0 0 12px var(--sr);animation:blink 1s infinite}
+@keyframes blink{50%{opacity:.25}}
+.pt{font-family:var(--disp);font-size:clamp(16px,2vw,20px);margin:8px 0 4px;line-height:1.15}
+.t0 .pt{font-size:clamp(20px,2.6vw,28px)}
+.pd{font-size:13px;color:var(--mu)}
+.pbar{height:4px;border-radius:2px;background:color-mix(in srgb,var(--tx) 10%,transparent);margin-top:12px;overflow:hidden}
+.pbar i{display:block;height:100%;background:var(--cy);transform-origin:0 50%;animation:drain linear forwards}
+@keyframes drain{to{transform:scaleX(0)}}
+.prow{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.pb{min-height:36px;padding:0 12px;border-radius:10px;border:1px solid var(--ln);background:var(--s2);font-size:13px;font-weight:600}
+.pb.go{background:var(--vt);color:var(--bg);border-color:var(--vt)}
+.rev{background:none;border:0;padding:6px 0 0;color:var(--cy);font-size:13px;text-decoration:underline;text-underline-offset:3px}
+.cd{display:flex;align-items:center;gap:14px;margin-top:6px}
+.cd svg{width:58px;height:58px;flex:none}
+.cd b{font-family:var(--disp);font-size:28px;font-variant-numeric:tabular-nums}
+.stages{display:flex;gap:8px;margin-top:16px;align-items:center;flex-wrap:wrap}
+.stg{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--ln);background:color-mix(in srgb,var(--s1) 80%,transparent);font-family:var(--mono);font-size:14px;color:var(--mu);display:flex;align-items:center;gap:8px}
+.stg small{font-family:'Inter',sans-serif;font-size:13px}
+.snd[aria-pressed=true]{color:var(--bg);background:var(--vt);border-color:var(--vt);box-shadow:none}
+.stg[aria-pressed=true]{color:var(--tx);border-color:var(--cy);box-shadow:inset 0 0 0 1px var(--cy)}
+.stg[data-k="T-0"][aria-pressed=true]{border-color:var(--sr);box-shadow:inset 0 0 0 1px var(--sr)}
+.hold{margin-left:auto;position:relative;min-height:44px;padding:0 18px 0 46px;border-radius:999px;border:1px solid var(--ln);background:var(--s1);font-weight:600;font-size:14px;user-select:none;-webkit-user-select:none;touch-action:none}
+.hold svg{position:absolute;left:8px;top:50%;width:30px;height:30px;transform:translateY(-50%) rotate(-90deg)}
+.hold circle{fill:none;stroke-width:3}
+@media(max-width:560px){.hold{margin-left:0}}
+.shake{animation:shake .45s}
+@keyframes shake{20%{transform:translate(-6px,2px) rotate(-.6deg)}40%{transform:translate(5px,-2px) rotate(.5deg)}60%{transform:translate(-3px,1px)}80%{transform:translate(2px,0)}}
+
+/* feature strip */
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--ln);border:1px solid var(--ln);border-radius:var(--r);overflow:hidden;margin-top:44px}
+.strip div{background:var(--s1);padding:22px}
+.strip b{display:block;font-family:var(--disp);font-weight:500;font-size:17px;margin-bottom:6px}
+.strip p{font-size:14.5px;color:var(--mu)}
+@media(max-width:900px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.strip{grid-template-columns:minmax(0,1fr)}}
+
+/* battery */
+.bat{position:relative;overflow:hidden;min-height:400px;display:flex;flex-direction:column;gap:20px}
+.bnum{display:flex;align-items:center;gap:20px}
+.bnum b{font-family:var(--disp);font-size:clamp(54px,8vw,92px);line-height:1;font-variant-numeric:tabular-nums;transition:color .3s}
+.bicon{width:110px;height:52px;flex:none}
+input[type=range]{width:100%;height:44px;accent-color:var(--vt);background:transparent}
+.track{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.track div{padding:10px 8px;border-radius:12px;border:1px solid var(--ln);font-size:13px;color:var(--mu);transition:all .3s}
+.track div b{display:block;font-family:var(--mono);font-size:14px;color:var(--tx)}
+.track div.on{border-color:currentColor}
+.bmsg{border-radius:16px;padding:16px 18px;border:1px solid var(--ln);background:var(--s2);transition:all .3s}
+.bmsg h3{font-family:var(--disp)}
+.bmsg.crit{border-color:var(--sr);animation:siren 1s infinite}
+@keyframes siren{50%{box-shadow:0 0 0 4px color-mix(in srgb,var(--sr) 35%,transparent),0 0 50px -6px var(--sr)}}
+.lock{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px;padding:24px;background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--sr) 92%,#000) 0 22px,color-mix(in srgb,var(--sr) 80%,#000) 22px 44px);color:#fff}
+.lock.on{display:flex;animation:pin .3s}
+.lock h3{font-family:var(--disp);font-size:clamp(24px,3vw,34px);font-weight:700}
+.lock .btn{background:#fff;color:#111;border-color:#fff}
+.brow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--mu)}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--vt)}
+.facts{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.facts li{padding-left:22px;position:relative;color:var(--mu)}
+.facts li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--vt)}
+.facts b{color:var(--tx);font-weight:600}
+
+/* roast */
+.roast{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+@media(max-width:900px){.roast{grid-template-columns:minmax(0,1fr)}}
+.lbl{font-size:13px;color:var(--mu);margin:18px 0 8px}
+.rc{border-radius:18px;padding:20px;background:var(--s2);border:1px solid var(--ln);min-height:220px;display:flex;flex-direction:column;gap:12px}
+.rc.in{animation:jolt .55s cubic-bezier(.2,.9,.2,1.3)}
+@keyframes jolt{0%{transform:scale(.92) rotate(-1.5deg);opacity:0}60%{transform:scale(1.02) rotate(.4deg)}}
+.lv{display:flex;gap:4px}
+.lv i{flex:1;height:6px;border-radius:3px;background:color-mix(in srgb,var(--tx) 12%,transparent);transition:background .3s}
+.lv i.on{background:var(--am)}.lv i.on:nth-child(3){background:var(--sr)}.lv i.on:nth-child(4){background:var(--sr);box-shadow:0 0 12px var(--sr)}
+.rq{font-family:var(--disp);font-weight:500;font-size:clamp(18px,2.2vw,23px);line-height:1.3}
+.rmeta{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--mu);flex-wrap:wrap}
+.receipt{margin-top:20px;background:#f7f4ec;color:#1b1b1b;font-family:var(--mono);font-size:13.5px;padding:22px 22px 34px;border-radius:6px 6px 0 0;position:relative;-webkit-mask:radial-gradient(circle 9px at 50% 100%,transparent 98%,#000) 0 0/18px 100%;mask:radial-gradient(circle 9px at 50% 100%,transparent 98%,#000) 0 0/18px 100%;animation:print .7s cubic-bezier(.2,.8,.2,1)}
+@keyframes print{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+.receipt h4{margin:0 0 4px;font-size:15px;text-align:center}
+.receipt .c{text-align:center;color:#666;margin-bottom:14px}
+.receipt .r{display:flex;justify-content:space-between;gap:12px;border-top:1px dashed #bbb;padding:7px 0}
+.receipt .q{border-top:1px dashed #bbb;padding-top:10px;font-style:italic}
+.receipt .v{margin-top:14px;text-align:center;font-weight:600;font-size:16px}
+
+/* slack */
+.inp{width:100%;min-height:52px;font:16px 'Inter',sans-serif;padding:12px 16px;border-radius:14px;border:1px solid var(--ln);background:var(--s2);color:var(--tx)}
+.hl{background:color-mix(in srgb,var(--sr) 30%,transparent);color:var(--tx);border-radius:4px;padding:0 3px;box-shadow:inset 0 -2px 0 var(--sr)}
+.sl{display:flex;gap:14px;align-items:flex-start}
+.sl .av{width:40px;height:40px;border-radius:12px;flex:none;background:linear-gradient(135deg,var(--pl),var(--cy))}
+.quiet{opacity:.55;filter:saturate(.3)}
+.tag{display:inline-flex;align-items:center;min-height:26px;padding:0 10px;border-radius:999px;font-size:12.5px;font-weight:600;background:color-mix(in srgb,var(--sr) 20%,transparent);color:var(--tx);border:1px solid color-mix(in srgb,var(--sr) 60%,transparent)}
+.tag.ok{background:color-mix(in srgb,var(--tx) 8%,transparent);border-color:var(--ln);color:var(--mu)}
+
+/* terminal */
+.term{border-radius:18px;background:#05050a;border:1px solid var(--ln);overflow:hidden;font-family:var(--mono);font-size:14px;color:#dcdcf0;position:relative;min-height:360px}
+.term .tb{display:flex;gap:7px;align-items:center;padding:12px 14px;border-bottom:1px solid #1c1b2b}
+.term .tb b{width:11px;height:11px;border-radius:50%;background:#2c2b40}
+.term .tb span{margin-left:10px;font-size:12.5px;color:#8c88aa}
+.term pre{margin:0;padding:16px;white-space:pre-wrap;word-break:break-word;min-height:150px}
+.term .pr{color:var(--vt)}
+.term .ok{color:#7ee2a8}.term .bad{color:#ff7a8a}.term .dim{color:#77749a}
+.caret{display:inline-block;width:8px;height:1.1em;vertical-align:-.2em;background:#dcdcf0;animation:blink 1s steps(1) infinite}
+.tal{position:absolute;right:14px;bottom:14px;left:14px;max-width:380px;margin-left:auto;border-radius:14px;padding:14px 16px;background:var(--s1);border:1px solid var(--ln);font-family:'Inter',sans-serif;color:var(--tx);animation:pin .45s cubic-bezier(.2,.9,.2,1.2)}
+.tal.bad{border-color:var(--sr)}
+.tal code{font-family:var(--mono);font-size:12.5px;color:var(--mu);overflow-wrap:anywhere}
+.sw{display:flex;align-items:center;gap:12px;min-height:44px;cursor:pointer;font-size:15px}
+.sw input{appearance:none;-webkit-appearance:none;width:46px;height:28px;border-radius:14px;background:var(--s2);border:1px solid var(--ln);position:relative;flex:none;cursor:pointer;transition:background .2s;margin:0}
+.sw input::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:var(--mu);transition:transform .2s,background .2s}
+.sw input:checked{background:var(--vt)}
+.sw input:checked::after{transform:translateX(18px);background:var(--bg)}
+
+/* audio */
+.ad{display:grid;gap:12px}
+.adr{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;background:var(--s2);border:1px solid var(--ln)}
+.adr b{font-family:var(--disp);font-weight:500;font-size:22px;font-variant-numeric:tabular-nums;transition:color .4s}
+.bad-c{color:var(--sr)}.good-c{color:var(--vt)}
+.wave{height:64px;width:100%;display:block}
+.chimes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:10px}
+@media(max-width:600px){.chimes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.chime{min-height:76px;border-radius:16px;border:1px solid var(--ln);background:var(--s1);text-align:left;padding:12px 14px;display:flex;flex-direction:column;justify-content:space-between;transition:border-color .2s,transform .15s}
+.chime:hover{border-color:var(--cy)}
+.chime.ring{animation:ring .5s}
+@keyframes ring{30%{transform:scale(1.04);border-color:var(--vt)}}
+.chime small{color:var(--mu);font-size:13px}
+
+/* disk */
+.dk{display:grid;gap:12px}
+.dr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center}
+.dr .bar{grid-column:1/-1;height:10px;border-radius:5px;background:color-mix(in srgb,var(--tx) 8%,transparent);overflow:hidden}
+.dr .bar i{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,var(--pl),var(--cy));transition:width 1.1s cubic-bezier(.6,0,.2,1)}
+.dr span{font-family:var(--mono);font-size:14px;font-variant-numeric:tabular-nums}
+.gauge{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.gauge b{font-family:var(--disp);font-size:clamp(40px,6vw,64px);line-height:1;font-variant-numeric:tabular-nums;transition:color .4s}
+
+/* themes */
+.themes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:36px}
+@media(max-width:900px){.themes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.th{border-radius:18px;border:1px solid var(--ln);padding:0;overflow:hidden;text-align:left;background:none;transition:transform .2s,border-color .2s}
+.th:hover{transform:translateY(-3px)}
+.th[aria-pressed=true]{border-color:var(--tx);box-shadow:0 0 0 2px var(--tx)}
+.th .pv{height:96px;padding:14px;display:flex;flex-direction:column;justify-content:space-between}
+.th .pv i{display:block;height:7px;border-radius:4px;width:60%}
+.th .pv span{display:flex;gap:6px}.th .pv span b{width:14px;height:14px;border-radius:50%}
+.th .nm{padding:12px 14px;font-weight:600;font-size:15px;background:var(--s1)}
+
+/* built */
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:40px}
+@media(max-width:900px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fig b{display:block;font-family:var(--disp);font-size:clamp(30px,4vw,48px);line-height:1;color:var(--vt);font-variant-numeric:tabular-nums}
+.fig p{margin-top:10px;color:var(--mu);font-size:14.5px}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1.1fr) 40px minmax(0,1fr);align-items:stretch;margin-top:20px}
+.flow .col{display:flex;flex-direction:column;gap:8px}
+.flow .col h3{font-size:14px;color:var(--mu);font-family:'Inter',sans-serif;font-weight:600;margin-bottom:4px}
+.node{padding:10px 12px;border-radius:12px;background:var(--s2);border:1px solid var(--ln);font-size:14px}
+.node code{font-family:var(--mono);font-size:12.5px;color:var(--cy);display:block}
+.core{border-color:var(--vt);background:color-mix(in srgb,var(--vt) 8%,var(--s1))}
+.arrow{position:relative}
+.arrow::before{content:"";position:absolute;top:50%;left:6px;right:6px;height:2px;background:linear-gradient(90deg,transparent,var(--cy));}
+.arrow i{position:absolute;top:calc(50% - 4px);width:8px;height:8px;border-radius:50%;background:var(--cy);box-shadow:0 0 10px var(--cy);animation:flow 1.8s linear infinite}
+@keyframes flow{from{left:0}to{left:calc(100% - 8px)}}
+@media(max-width:900px){.flow{grid-template-columns:minmax(0,1fr)}.arrow{height:36px}.arrow::before{top:4px;bottom:4px;left:50%;right:auto;width:2px;height:auto;background:linear-gradient(180deg,transparent,var(--cy))}.arrow i{left:calc(50% - 4px);top:0;animation:flowv 1.8s linear infinite}}
+@keyframes flowv{from{top:0}to{top:calc(100% - 8px)}}
+.eng{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+@media(max-width:900px){.eng{grid-template-columns:minmax(0,1fr)}}
+.eng .card p{color:var(--mu);font-size:15px;margin-top:8px}
+.eng code{font-family:var(--mono);font-size:13px;color:var(--cy)}
+.tricks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+@media(max-width:900px){.tricks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.tricks{grid-template-columns:minmax(0,1fr)}}
+.tricks div{border-top:2px solid var(--pl);padding-top:12px}
+.tricks b{display:block;font-weight:600}
+.tricks p{color:var(--mu);font-size:14.5px;margin-top:4px}
+
+/* privacy */
+.priv{background:var(--s1);border-block:1px solid var(--ln)}
+.never{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.never span{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;border:1px dashed var(--ln);color:var(--mu);text-decoration:line-through;text-decoration-color:var(--sr);text-decoration-thickness:2px}
+
+/* platforms */
+.plats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:36px}
+@media(max-width:900px){.plats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.plat{min-height:170px;display:flex;flex-direction:column;justify-content:space-between}
+.plat h3{font-family:var(--disp);font-size:22px}
+.plat.now{border-color:var(--vt);background:color-mix(in srgb,var(--vt) 7%,var(--s1))}
+.badge{align-self:flex-start;font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px;border:1px solid var(--ln);color:var(--mu)}
+.now .badge{background:var(--vt);color:var(--bg);border-color:var(--vt)}
+
+/* pricing */
+.price{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0;border-radius:28px;overflow:hidden;border:1px solid var(--ln);margin-top:36px}
+@media(max-width:900px){.price{grid-template-columns:minmax(0,1fr)}}
+.pl{padding:clamp(24px,4vw,48px);background:var(--vt);color:var(--bg)}
+.pl h3{font-family:var(--disp);font-size:24px;font-weight:700}
+.amt{font-family:var(--disp);font-size:clamp(64px,10vw,120px);font-weight:700;line-height:1;margin:20px 0 6px;letter-spacing:-.03em}
+.pl .btn{background:var(--bg);color:var(--tx);border-color:var(--bg);margin-top:26px;min-height:56px;padding:0 30px;font-size:17px}
+.pr{padding:clamp(24px,4vw,48px);background:var(--s1)}
+.pr ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.pr li{display:flex;gap:12px}
+.pr li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--vt);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 0a10 10 0 100 20 10 10 0 000-20zm-1.5 14.2L4.3 10l1.4-1.4 2.8 2.8 5.8-5.8 1.4 1.4z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 0a10 10 0 100 20 10 10 0 000-20zm-1.5 14.2L4.3 10l1.4-1.4 2.8 2.8 5.8-5.8 1.4 1.4z'/%3E%3C/svg%3E") center/contain no-repeat}
+.note{margin-top:14px;font-size:14px;min-height:22px}
+.was{font-size:.32em;margin-inline-start:.35em;opacity:.6;letter-spacing:0;vertical-align:.9em}
+.cd{font-variant-numeric:tabular-nums;font-weight:600}
+
+/* faq */
+.faq{margin-top:30px;border-top:1px solid var(--ln)}
+.faq details{border-bottom:1px solid var(--ln)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font-weight:600;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:8px;top:50%;width:12px;height:12px;border-right:2px solid var(--mu);border-bottom:2px solid var(--mu);transform:translateY(-70%) rotate(45deg);transition:transform .25s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq details p{padding:0 0 22px;color:var(--mu);max-width:70ch}
+
+.final{text-align:center}
+.final h2{margin:0 auto;max-width:18ch}
+.final .cta{justify-content:center}
+.steps{list-style:none;counter-reset:st;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:34px;padding:0}
+.steps li{counter-increment:st;position:relative;padding:22px 22px 22px 64px;border:1px solid var(--ln);border-radius:18px;background:var(--s1);color:var(--mu);font-size:15.5px;line-height:1.55}
+.steps li::before{content:counter(st);position:absolute;left:20px;top:20px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--s2);color:var(--vt);font-weight:700;font-size:14px}
+.steps b{color:var(--tx);display:block;margin-bottom:4px}
+.steps code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em;color:var(--tx)}
+footer a{color:var(--tx);text-decoration:underline;text-underline-offset:3px}
+footer{padding:28px max(5vw,16px) 40px;border-top:1px solid var(--ln);display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;color:var(--mu);font-size:14px}
+
+/* toasts */
+#toasts{position:fixed;right:max(16px,2vw);bottom:max(16px,2vw);z-index:70;display:grid;gap:10px;width:min(360px,calc(100vw - 32px))}
+.toast{border-radius:16px;padding:14px 16px;background:var(--s1);border:1px solid var(--ln);box-shadow:0 24px 70px -20px #000;animation:pin .45s cubic-bezier(.2,.9,.2,1.2)}
+.toast.s2{border-color:var(--am)}.toast.s3{border-color:var(--sr);animation:pin .45s,siren 1.2s infinite .45s}
+.toast .th2{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;color:var(--mu)}
+.toast .x{width:44px;height:44px;margin:-12px -12px -12px 0;border:0;background:none;color:var(--mu);font-size:22px;line-height:1}
+.toast p{margin-top:6px;font-weight:500}
+.toast .prow{margin-top:10px}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+
+<nav class="nav" aria-label="Main">
+  <a class="logo" href="#top" aria-label="Scream Hard home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--s2)"/><path d="M16 7.5c-3.3 0-5.6 2.5-5.6 5.8v3.8l-1.9 3h15l-1.9-3v-3.8c0-3.3-2.3-5.8-5.6-5.8zm-2.2 14.6a2.3 2.3 0 004.4 0z" fill="var(--vt)"/><path d="M24 9.5a8 8 0 012.2 5.5M25.5 6.5a12 12 0 013.2 8.5" stroke="var(--sr)" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+    Scream Hard
+  </a>
+  <div class="links">
+    <a href="#battery">Battery</a><a href="#focus">Focus</a><a href="#slack">Slack</a><a href="#terminal">Terminal</a><a href="#audio">Audio</a><a href="#disk">Disk</a><a href="#themes">Themes</a><a href="#built">How it's built</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+  </div>
+  <a class="btn hot" href="#pricing">Get it for Mac</a>
+</nav>
+
+<header class="hero band" id="top">
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="wrap g2">
+    <div>
+      <h1>Your Mac speaks up before your day goes wrong.</h1>
+      <p class="lede">Scream Hard lives in your menu bar and warns you in stages: about the meeting that starts in five minutes, the battery about to die, the Slack ping that actually matters, the build that just finished and the focus you just lost.</p>
+      <div class="cta">
+        <a class="btn hot" href="#pricing" data-cta>Buy for $19</a>
+        <a class="btn" href="#battery">See it escalate</a>
+      </div>
+      <div class="meta"><span><i></i>macOS 14 Sonoma or later</span><span>No Accessibility permission</span><span>No telemetry</span></div>
+    </div>
+    <div>
+      <div class="mac" id="mac" role="group" aria-label="A Mac screen showing a Scream Hard meeting alert">
+        <div class="mbar"><b>Scream Hard</b><span class="mu">File</span><span class="mu">View</span><span class="sp"></span><span class="mbell"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5c-2.3 0-4 1.8-4 4.1v2.7L2.7 10.5h10.6L12 8.3V5.6c0-2.3-1.7-4.1-4-4.1zM6.4 12a1.7 1.7 0 003.2 0z" fill="currentColor"/></svg><span id="nexth">next</span></span><span id="clock" class="mu"></span></div>
+        <div class="desk"><div class="win"><div class="dots"><b></b><b></b><b></b></div><i></i><i></i><i></i></div><div id="panel"></div></div>
+      </div>
+      <div class="stages" role="group" aria-label="Meeting alert stages">
+        <button class="stg" data-k="T-5" aria-pressed="false">T-5 <small>prep</small></button>
+        <button class="stg" data-k="T-1" aria-pressed="false">T-1 <small>countdown</small></button>
+        <button class="stg" data-k="T-0" aria-pressed="false">T-0 <small>start</small></button>
+        <button class="stg snd" data-snd aria-pressed="false"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2zM11 5.5a3.5 3.5 0 010 5M12.8 3.5a6 6 0 010 9" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg><span>Sound off</span></button>
+        <button class="hold" id="hold" aria-label="Hold to scream: press and hold to send a sound wave">
+          <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="14" stroke="var(--ln)"/><circle id="holdc" cx="18" cy="18" r="14" stroke="var(--sr)" stroke-dasharray="88" stroke-dashoffset="88" stroke-linecap="round"/></svg>
+          Hold to scream
+        </button>
+      </div>
+      <p class="small" style="margin-top:10px">Runs faster than real time, like the app's 60-second demo. Sound is off by default, as in the app: turn it on to hear each stage. The bell in the menu bar counts down to your own next round hour.</p>
+    </div>
+  </div>
+</header>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="strip">
+      <div><b>Three stages, no surprises</b><p>A prep card at T-5 that hides itself, a countdown at T-1, a prompt you can't miss at T-0.</p></div>
+      <div><b>One-click join</b><p>Zoom, Google Meet, Teams, Webex, FaceTime, Whereby and Slack links, with a chooser when there are several.</p></div>
+      <div><b>Read-only calendar</b><p>Looks 48 hours ahead through your Mac's own calendars and never edits a thing.</p></div>
+      <div><b>Private by default</b><p>Shows "Meeting starting" until you tap Reveal details, so a screen share stays clean.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="battery">
+  <div class="wrap g2">
+    <div>
+      <h2>It gets louder as your battery gets lower.</h2>
+      <p class="lede">Most Macs whisper once at 10% and then die mid-call. Scream Hard escalates: a warning at 15%, urgent at 10%, a looping siren at 5% and a full lockdown at 1% that only a charger can clear.</p>
+      <ul class="facts">
+        <li><b>Clears the instant you plug in.</b> No dismissing, no leftover banners.</li>
+        <li><b>Catches the sneaky stuff:</b> a charger pulled by accident, or plugged in but not charging.</li>
+        <li><b>Zero extra permissions.</b> It reads power state through IOKit.</li>
+      </ul>
+    </div>
+    <div class="card bat" id="batcard">
+      <div class="bnum">
+        <b id="bpct">40%</b>
+        <svg class="bicon" viewBox="0 0 110 52" aria-hidden="true"><rect x="2" y="2" width="96" height="48" rx="11" fill="none" stroke="var(--mu)" stroke-width="3"/><rect x="101" y="17" width="7" height="18" rx="3" fill="var(--mu)"/><rect id="bfill" x="8" y="8" width="84" height="36" rx="6" fill="var(--vt)"/><path id="bolt" d="M53 10 40 29h10l-3 13 14-20H50z" fill="var(--bg)" opacity="0"/></svg>
+      </div>
+      <label for="bat" class="small">Drag to drain the battery</label>
+      <input type="range" id="bat" min="0" max="100" value="40">
+      <div class="track" id="btrack"></div>
+      <div class="bmsg" id="bmsg"></div>
+      <div class="brow">
+        <button class="btn" id="bplay">Play the drop</button>
+        <button class="btn" id="bplug" aria-pressed="false">Plug in charger</button>
+        <button class="btn snd" data-snd aria-pressed="false"><span>Sound off</span></button>
+        <span class="live" id="blive"></span>
+      </div>
+      <div class="lock" id="block" role="alertdialog" aria-label="Battery lockdown">
+        <svg width="56" height="56" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 1 21h22zm-1 6h2v7h-2zm0 9h2v2h-2z" fill="#fff"/></svg>
+        <h3>1% left. Plug in now.</h3>
+        <p>No snooze. No dismiss. This screen stays until power arrives.</p>
+        <button class="btn" id="bplug2">Plug in charger</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="focus" style="background:var(--s1);border-block:1px solid var(--ln)">
+  <div class="wrap">
+    <h2>Drift off task and it roasts you, in a voice you pick.</h2>
+    <p class="lede">Start a 25 or 45 minute Focus Sprint. If you linger in an app you've marked as distracting, Scream Hard notices after a grace period and calls it out, getting less polite each time. Switch back to work and the alert disappears on its own.</p>
+    <div class="roast" style="margin-top:36px">
+      <div>
+        <p class="lbl">Who roasts you</p>
+        <div class="chips" id="personas"></div>
+        <p class="lbl">What you did</p>
+        <div class="chips" id="triggers"></div>
+        <div class="cta" style="margin-top:22px">
+          <button class="btn hot" id="distract">Get distracted</button>
+          <button class="btn" id="endsprint">End sprint</button>
+        </div>
+        <p class="small" style="margin-top:14px">Lines are taken from the app's roast engine. Sample sprint numbers.</p>
+      </div>
+      <div>
+        <div class="rc" id="rcard"></div>
+        <div id="receipt"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="slack">
+  <div class="wrap g2">
+    <div>
+      <h2>Only the Slack pings that matter break through.</h2>
+      <p class="lede">Connect Slack if you want to. Scream Hard listens for @mentions, DMs, people you mark as VIPs and whole-word urgent keywords. Everything else stays quiet. Tokens live in your Keychain, and previews stay hidden until you choose to read them.</p>
+      <p class="small" style="margin-top:18px">Try typing "production is fine" and then "prod is down". Only whole words count.</p>
+    </div>
+    <div class="card">
+      <label for="sk" class="small">A message arrives in #payments</label>
+      <input class="inp" id="sk" value="is prod down? need eyes on checkout" autocomplete="off" style="margin-top:8px">
+      <div class="chips" id="senders" style="margin-top:12px"></div>
+      <div class="rc" id="sres" style="margin-top:16px;min-height:0"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="terminal" style="background:var(--s1);border-block:1px solid var(--ln)">
+  <div class="wrap g2">
+    <div>
+      <h2>Your long build pings you the moment it's done.</h2>
+      <p class="lede">Prefix any command with <code style="font-family:var(--mono);color:var(--vt)">scream</code>, or paste the one-click hooks for zsh, Claude Code and Cursor. When a job finishes or an agent needs you, you get an alert with a button straight back to Terminal, Ghostty, Cursor or VS Code.</p>
+      <ul class="facts">
+        <li><b>Secrets are scrubbed.</b> Tokens and passwords in a command show up as [REDACTED].</li>
+        <li><b>Stays out of your way.</b> If you're already looking at that terminal, there's no alert.</li>
+        <li><b>Can't be triggered by a web page.</b> The local hook needs a 128-bit token kept in Keychain.</li>
+      </ul>
+      <label class="sw" style="margin-top:22px"><input type="checkbox" id="looking"> I'm already looking at the terminal</label>
+    </div>
+    <div class="term" aria-live="polite">
+      <div class="tb"><b></b><b></b><b></b><span>~/projects/app</span></div>
+      <pre id="tout"></pre>
+      <div id="talert"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="audio">
+  <div class="wrap g2">
+    <div>
+      <h2>Crackling audio, diagnosed and fixed in one click.</h2>
+      <p class="lede">Audio Doctor reads your Mac's real output and input sample rates, spots the Bluetooth call-mode trap that drops you to 16 kHz, and resets the stream to 48 kHz without a password. Left, right and both-speaker test tones tell you if it's software or hardware.</p>
+      <p class="lbl">Alert sounds, synthesised live in your browser</p>
+      <div class="chimes" id="chimes"></div>
+    </div>
+    <div class="card ad">
+      <div class="adr"><span>Output · Bluetooth headset</span><b id="orate" class="bad-c">16 kHz</b></div>
+      <div class="adr"><span>Input · Headset mic</span><b id="irate" class="bad-c">16 kHz</b></div>
+      <canvas class="wave" id="wave" aria-hidden="true"></canvas>
+      <p id="adx" class="small">Call mode detected. This is why music sounds like a phone line.</p>
+      <div class="brow">
+        <button class="btn hot" id="flush">Flush to 48 kHz</button>
+        <button class="btn" data-pan="-1">Left</button><button class="btn" data-pan="1">Right</button><button class="btn" data-pan="0">Both</button>
+      </div>
+      <p class="small">The speaker buttons play a real 440 Hz tone. Turn your volume down a little first.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="disk" style="background:var(--s1);border-block:1px solid var(--ln)">
+  <div class="wrap g2">
+    <div>
+      <h2>Frees developer junk without touching your files.</h2>
+      <p class="lede">When free space drops under 5 GB, Scream Hard tells you, and gets louder under 1.5 GB. Its cleaner only empties an allowlist of caches you can safely rebuild, and it never follows a symlink out of them.</p>
+    </div>
+    <div class="card dk">
+      <div class="gauge"><b id="free">3.8 GB</b><span class="mu" id="freel">free · below the 5 GB warning</span></div>
+      <div id="drows" class="dk"></div>
+      <div class="brow"><button class="btn hot" id="clean">Clean safely</button><button class="btn" id="dreset">Reset</button></div>
+      <p class="small">Sample sizes.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="themes">
+  <div class="wrap">
+    <h2>Eight calm themes. Try one on this page.</h2>
+    <p class="lede">These are the app's real palettes. Pick one and the whole site, the sound waves included, switches to it.</p>
+    <div class="themes" id="tgrid"></div>
+  </div>
+</section>
+
+<section class="band" id="built" style="background:var(--s1);border-block:1px solid var(--ln)">
+  <div class="wrap">
+    <h2>Built natively, and tested like infrastructure.</h2>
+    <p class="lede">Scream Hard is written in Swift 6. Every rule about what to show and when lives in a pure, Foundation-only core that runs the same way in tests as on your Mac. The app layer turns those decisions into native panels, sounds and menu bar state.</p>
+    <div class="figs">
+      <div class="card fig"><b>Swift 6</b><p>SwiftUI and AppKit, macOS 14 and later</p></div>
+      <div class="card fig"><b data-count="6342">6,342</b><p>lines in the Foundation-only core</p></div>
+      <div class="card fig"><b data-count="10381">10,381</b><p>lines of native app code</p></div>
+      <div class="card fig"><b data-count="62">62</b><p>automated tests on fake clocks and mock calendars</p></div>
+    </div>
+    <div class="card" style="margin-top:12px">
+      <div class="flow">
+        <div class="col"><h3>Signals</h3>
+          <div class="node">Calendars<code>EventKit</code></div><div class="node">Power<code>IOKit</code></div><div class="node">Slack<code>Socket Mode</code></div><div class="node">Active app<code>NSWorkspace</code></div><div class="node">Terminal hooks<code>screamhard://</code></div></div>
+        <div class="arrow"><i></i></div>
+        <div class="col"><h3>ScreamHardCore</h3>
+          <div class="node core">SchedulerReducer<code>pure state transitions</code></div><div class="node core">RulesEngine<code>quiet hours, pauses, snoozes</code></div><div class="node core">Battery, Focus, Slack, Terminal, Health engines</div><div class="node core">RoastEngine<code>5 personas · 4 levels</code></div></div>
+        <div class="arrow"><i></i></div>
+        <div class="col"><h3>On screen</h3>
+          <div class="node">Non-activating panels<code>NSPanel · all Spaces</code></div><div class="node">Menu bar status</div><div class="node">Synthesised chimes</div><div class="node">Global hotkey<code>⌥⌘S</code></div></div>
+      </div>
+    </div>
+    <div class="eng">
+      <div class="card"><h3>Alerts that never steal your keyboard</h3><p>Panels are non-activating and join every Space, so typing in your editor isn't interrupted.</p></div>
+      <div class="card"><h3>Links checked before they're clickable</h3><p>Meeting links are pulled from untrusted calendar text without running any markup, and only <code>https</code> on known meeting hosts gets a Join button.</p></div>
+      <div class="card"><h3>A hotkey without Accessibility</h3><p>Silence or snooze anything with <code>⌥⌘S</code>, registered through Carbon's public hotkey API.</p></div>
+      <div class="card"><h3>Diagnostics with nothing personal</h3><p>A 7-day log that keeps timings and identifiers only. No titles, notes, attendees or links ever touch disk.</p></div>
+      <div class="card"><h3>State that survives crashes</h3><p>An atomic state store writes settings and history in one step, and purges expired records after 30 days.</p></div>
+      <div class="card"><h3>One core, more platforms</h3><p>iPhone reuses the same Swift core. Android and Windows versions are ported from it and in progress.</p></div>
+    </div>
+    <p class="lbl" style="margin-top:44px">What this page is doing while you read it</p>
+    <div class="tricks">
+      <div><b>A live shader</b><p>The sound waves behind the hero are drawn on your GPU and take their colours from the theme you pick.</p></div>
+      <div><b>Real sounds</b><p>Every chime and test tone is synthesised on the spot with the Web Audio API. No audio files.</p></div>
+      <div><b>Your real battery</b><p>Where your browser shares it, the battery demo starts at your actual charge and follows your charger.</p></div>
+      <div><b>A Focus Guard of its own</b><p>Switch tabs and come back. Or sit still for a while. You'll see.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band priv" id="privacy" style="background:var(--bg)">
+  <div class="wrap g2">
+    <div>
+      <h2>Your calendar stays on your Mac.</h2>
+      <p class="lede">Scream Hard is local-first. Nothing is sent anywhere unless you connect Slack yourself, and even then it talks straight from your Mac to Slack.</p>
+    </div>
+    <div>
+      <ul class="facts" style="margin:0">
+        <li><b>Stored locally:</b> identifiers, timings, settings and action history. Never titles, notes, attendees or links.</li>
+        <li><b>Escape hatches:</b> Presentation pause, Pause 30 min, Until 09:00, quiet hours and Clear local data.</li>
+        <li><b>Sound is opt-in</b> and off by default.</li>
+      </ul>
+      <p class="lbl" style="margin-top:28px">Never requested</p>
+      <div class="never"><span>Accessibility</span><span>Screen Recording</span><span>Full Disk Access</span><span>Microphone</span><span>Camera</span><span>Bluetooth</span><span>Contacts</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="platforms" style="background:var(--s1);border-block:1px solid var(--ln)">
+  <div class="wrap">
+    <h2>On your Mac now. Your phone and PC next.</h2>
+    <div class="plats">
+      <div class="card plat now"><span class="badge">Mac</span><div><h3>macOS</h3><p class="mu">Menu-bar app for macOS 14 Sonoma or later.</p></div></div>
+      <div class="card plat"><span class="badge">Coming soon</span><div><h3>iPhone</h3><p class="mu">Meeting alerts, Live Activities and focus sprints.</p></div></div>
+      <div class="card plat"><span class="badge">Coming soon</span><div><h3>Android</h3><p class="mu">Exact-time meeting alerts and Slack pings.</p></div></div>
+      <div class="card plat"><span class="badge">Coming soon</span><div><h3>Windows</h3><p class="mu">A tray app with calendar and Slack alerts.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="pricing">
+  <div class="wrap">
+    <h2 id="priceh">One price. Every feature.</h2>
+    <div class="price">
+      <div class="pl">
+        <h3>Scream Hard for Mac</h3>
+        <div class="amt"><span data-price>$19</span><s class="was" data-was hidden></s></div>
+        <p data-terms>One-time purchase</p>
+        <a class="btn" id="buy" href="#pricing">Buy for $19</a>
+        <p class="note cd" id="freecd" aria-live="off"></p>
+        <p class="note" id="buynote" aria-live="polite"></p>
+      </div>
+      <div class="pr">
+        <ul>
+          <li>Staged meeting alerts with one-click join</li>
+          <li>Battery escalation up to the 1% lockdown</li>
+          <li>Focus Sprints with the roast you choose</li>
+          <li>Slack mentions, DMs, VIPs and urgent keywords</li>
+          <li>Terminal and coding-agent alerts</li>
+          <li>Audio Doctor and safe disk cleanup</li>
+          <li>Call readiness: offline and headset warnings</li>
+          <li>All 8 themes and 4 alert sounds</li>
+        </ul>
+      </div>
+    </div>
+    <p class="small" style="margin-top:14px" id="pricenote">Sample price. Checkout is not connected yet.</p>
+  </div>
+</section>
+
+<section class="band" id="setup">
+  <div class="wrap">
+    <h2>Set up in two minutes.</h2>
+    <p class="lede">Only the first two steps are needed. The rest live in Settings, under the gear in the menu bar or ⌘ ,</p>
+    <ol class="steps">
+      <li><b>Connect your calendar</b>Press Connect calendars, allow Full Access when macOS asks, and pick the calendars that count. Battery, Focus and Health need no permission.</li>
+      <li><b>Pick your guards</b>Keep the battery siren and call checks on or switch them off, then press Finish &amp; activate Scream Hard.</li>
+      <li><b>Hook up your terminal</b>In Settings › Terminal, turn on the local hook, copy the snippet for zsh, Claude Code or Cursor, and paste it where it says. Then run <code>scream &lt;command&gt;</code>.</li>
+      <li><b>Add Slack</b>In Settings › Slack, paste your Slack app's <code>xapp-</code> token and press Connect Slack. It stays in your Keychain.</li>
+      <li><b>Start a Focus Sprint</b>In Settings › Focus, press Start 25m Sprint. Drift off and get roasted, finish and get the receipt.</li>
+      <li><b>Launch at login</b>Turn it on in Settings › Privacy. It's off until you do.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="faq" style="background:var(--s1);border-block:1px solid var(--ln)">
+  <div class="wrap">
+    <h2>Questions, answered straight.</h2>
+    <div class="faq" id="faqs"></div>
+  </div>
+</section>
+
+<section class="band final">
+  <div class="wrap">
+    <h2>Stop finding out too late.</h2>
+    <p class="lede" style="margin-inline:auto">Meetings, battery, Slack, builds and focus, all handled from one quiet icon that knows when to get loud.</p>
+    <div class="cta"><a class="btn hot" href="#pricing" data-cta>Buy for $19</a><a class="btn" href="#top">Replay the demo</a></div>
+  </div>
+</section>
+
+<footer><span>Scream Hard · for macOS 14 and later</span><span>Made by Shaunak Jagtap · <a href="https://www.linkedin.com/in/shaunak-jagtap-ios" target="_blank" rel="noopener">Connect on LinkedIn</a></span><span>iPhone, Android and Windows coming soon</span></footer>
+
+<div id="toasts" aria-live="polite"></div>
+
+<script>
+{
+/* ===== Sales settings: change the price and checkout link here ===== */
+const SALE = {price: '$19', terms: 'One-time purchase', checkoutUrl: '',
+  /* Free for life for anyone who downloads before this moment (end of Christmas Day, India time). */
+  freeUntil: '2026-12-25T23:59:59+05:30',
+  /* Public link to ScreamHard.dmg. Empty means the download is not ready yet. */
+  downloadUrl: 'https://github.com/shaunak-jagtap/ScreamHard-downloads/raw/main/ScreamHard.dmg'};
+
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const root = document.documentElement;
+let store = null; try { store = localStorage } catch (e) {}
+
+const END = new Date(SALE.freeUntil).getTime();
+const isFree = () => Date.now() <= END;
+function applySale() {
+  const free = isFree();
+  $$('[data-price]').forEach(e => e.textContent = free ? 'Free' : SALE.price);
+  $$('[data-was]').forEach(e => { e.hidden = !free; e.textContent = SALE.price });
+  $$('[data-terms]').forEach(e => e.textContent = free ? 'Free for life if you download it by Christmas. Every feature, every update.' : SALE.terms);
+  $$('[data-cta]').forEach(e => e.textContent = free ? 'Get it free for life' : 'Buy for ' + SALE.price);
+  $('#buy').textContent = free ? 'Download free for Mac' : 'Buy for ' + SALE.price;
+  $('#priceh').textContent = free ? 'Free for life, until Christmas.' : 'One price. Every feature.';
+  $('#pricenote').textContent = free ? 'After 25 December, Scream Hard costs ' + SALE.price + '. Download before then and you never pay.' : 'Sample price. Checkout is not connected yet.';
+  $('#freecd').hidden = !free;
+  return free;
+}
+function tickCd() {
+  const ms = END - Date.now();
+  if (ms <= 0) { applySale(); return }
+  const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60, sec = Math.floor(ms / 1e3) % 60;
+  $('#freecd').textContent = 'Free offer ends in ' + d + 'd ' + String(h).padStart(2, '0') + 'h ' + String(m).padStart(2, '0') + 'm ' + String(sec).padStart(2, '0') + 's';
+  setTimeout(tickCd, 1000 - Date.now() % 1000);
+}
+if (applySale()) tickCd();
+function linkBuy() {
+  const b = $('#buy'), url = isFree() ? SALE.downloadUrl : SALE.checkoutUrl;
+  if (url) { b.href = url; b.target = '_blank'; b.rel = 'noopener' }
+  else { b.href = '#pricing'; b.removeAttribute('target') }
+}
+linkBuy();
+setInterval(linkBuy, 60000);
+$('#buy').addEventListener('click', ev => {
+  if (isFree() ? SALE.downloadUrl : SALE.checkoutUrl) return;
+  ev.preventDefault();
+  $('#buynote').textContent = isFree() ? 'The download is being built right now. Check back shortly.' : 'Checkout is not connected yet. It will be soon.';
+});
+
+/* ===== Themes ===== */
+const THEMES = [
+  ['Afterglow','07060D','100E1C','1A1730','353059','F5F3FF','B8B2D8','FF3B5C','D7FF3A','22F0FF','FFB020','A87BFF'],
+  ['Nordic Twilight','09111A','101B27','192839','273B52','ECF4FB','99B2C9','FF5A6E','6BE5B8','62D4EC','F2B866','8BA6FF'],
+  ['Muted Sage','0B120F','131E19','1C2B24','2C4036','EFF5F0','9FB5A8','F05E57','8CD1A4','76C7C0','E5B96F','B3B995'],
+  ['Warm Espresso','120E0C','1C1613','28201B','42352D','F6EFE8','BEADA0','F25A52','D9C279','8CC5B8','EBA558','C896B8'],
+  ['Golden Hour','140E15','1F1622','2C2030','49354F','FAF1F5','C8B0C2','FF5D73','F8BD68','7DC7F7','FF9F5A','CE8EFF'],
+  ['Lavender Mist','100E1A','191628','242038','3C365C','F5F2FF','B9B2D9','F45B7B','8DE2BC','84D2F6','F0BE78','BEA6FF'],
+  ['Monochrome Slate','0D0F12','16191E','20252C','323842','F2F4F8','9BA3B0','F24B59','E2E8F0','94B8D8','E5AD54','A8B0BE'],
+  ['Zen Paper','F3F0E8','FCFBF7','EAE5D9','D8D1C2','1D221F','5C635E','D6384B','2E7D5B','1D788A','B86E14','6F56A6']
+];
+const KEYS = ['bg','s1','s2','ln','tx','mu','sr','vt','cy','am','pl'];
+let theme = 0;
+const applyTheme = i => {
+  theme = i;
+  KEYS.forEach((k, j) => root.style.setProperty('--' + k, '#' + THEMES[i][j + 1]));
+  root.style.colorScheme = i === 7 ? 'light' : 'dark';
+  $$('.th').forEach((b, j) => b.setAttribute('aria-pressed', j === i));
+  try { store && store.setItem('sh-theme', i) } catch (e) {}
+};
+$('#tgrid').innerHTML = THEMES.map((t, i) => `<button class="th" aria-pressed="false" data-i="${i}"><div class="pv" style="background:#${t[1]}"><i style="background:#${t[5]};opacity:.85"></i><span><b style="background:#${t[7]}"></b><b style="background:#${t[8]}"></b><b style="background:#${t[9]}"></b><b style="background:#${t[11]}"></b></span></div><div class="nm">${t[0]}</div></button>`).join('');
+$$('.th').forEach(b => b.addEventListener('click', () => applyTheme(+b.dataset.i)));
+let saved = 0; try { saved = +(store && store.getItem('sh-theme')) || 0 } catch (e) {}
+applyTheme(saved >= 0 && saved < 8 ? saved : 0);
+const cssv = k => getComputedStyle(root).getPropertyValue('--' + k).trim();
+const rgb = h => { h = h.replace('#', ''); return [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16) / 255) };
+
+/* ===== Scroll progress ===== */
+const prog = $('#prog');
+const onScroll = () => { const m = document.documentElement.scrollHeight - innerHeight; prog.style.transform = `scaleX(${m > 0 ? scrollY / m : 0})` };
+addEventListener('scroll', onScroll, {passive: true}); onScroll();
+
+/* ===== Sound: synthesised to WAV and played through an audio element (works with the iPhone silent switch and in sandboxed frames), with Web Audio as a fallback ===== */
+const SR = 44100, player = new Audio(), wavCache = {};
+player.preload = 'auto';
+let soundOn = false;
+try { soundOn = !!(store && store.getItem('sh-sound') === '1') } catch (e) {}
+/* The app's own tones, ported sample for sample from App/Coordinator/SystemServices.swift */
+const TAU = 2 * Math.PI, sin = Math.sin, exp = Math.exp, mn = Math.min;
+const TONES = {
+  warmBell: [0.85, t => {
+    if (t < 0.22) { const env = mn(1, t / 0.015) * exp(-t * 5); return (sin(TAU * 587.33 * t) * 0.75 + sin(TAU * 1174.66 * t) * 0.25) * env * 0.48 }
+    const t2 = t - 0.22, env = mn(1, t2 / 0.015) * exp(-t2 * 4.5); return (sin(TAU * 880 * t2) * 0.8 + sin(TAU * 1320 * t2) * 0.2) * env * 0.52;
+  }],
+  crispSonar: [0.75, t => { const env = mn(1, t / 0.008) * exp(-t * 5.8); return (sin(TAU * 1046.5 * t) * 0.7 + sin(TAU * 2093 * t) * 0.22 + sin(TAU * 523.25 * t) * 0.08) * env * 0.5 }],
+  sirenPulse: [0.90, t => {
+    const beat = t < 0.42 ? t : t - 0.44;
+    if (beat < 0 || beat >= 0.36) return 0;
+    const env = mn(1, beat / 0.012) * exp(-beat * 6.5), f = 660 + 330 * mn(1, beat / 0.16);
+    return (sin(TAU * f * beat) * 0.78 + sin(TAU * f * 2 * beat) * 0.22) * env * 0.54;
+  }],
+  urgentTriple: [0.95, t => {
+    let mix = 0;
+    for (const [st, f] of [[0, 659.25], [0.18, 830.61], [0.36, 987.77]]) if (t >= st) { const lt = t - st, env = mn(1, lt / 0.01) * exp(-lt * 6); mix += (sin(TAU * f * lt) * 0.8 + sin(TAU * f * 2 * lt) * 0.2) * env * 0.36 }
+    return mix;
+  }]
+};
+const renderTone = name => { const [dur, fn] = TONES[name], n = Math.floor(SR * dur), out = new Float32Array(n); for (let i = 0; i < n; i++) out[i] = fn(i / SR); return [out] };
+/* the app's continuous siren: a seamless 1.2 s sweep, 620 Hz up to 1100 Hz and back, looped at 5% and below */
+const renderSiren = () => {
+  const dur = 1.2, n = Math.floor(SR * dur), out = new Float32Array(n); let ph = 0;
+  for (let i = 0; i < n; i++) { const t = i / SR, c = t / dur, f = 620 + 480 * (0.5 - 0.5 * Math.cos(TAU * c)); ph += TAU * f / SR; out[i] = (sin(ph) * 0.72 + sin(ph * 2) * 0.2 + sin(ph * 3) * 0.08) * (0.65 + 0.35 * sin(Math.PI * c)) * 0.65 }
+  return [out];
+};
+/* Audio Doctor's 440 Hz speaker test, in the left, right or both channels */
+const renderTest = pan => {
+  const n = Math.floor(SR * 0.9), Lc = new Float32Array(n), Rc = new Float32Array(n);
+  for (let i = 0; i < n; i++) { const t = i / SR, env = mn(1, t / 0.01) * mn(1, (0.9 - t) / 0.05), v = sin(TAU * 440 * t) * env * 0.5; Lc[i] = pan <= 0 ? v : 0; Rc[i] = pan >= 0 ? v : 0 }
+  return [Lc, Rc];
+};
+const wavUrl = chans => {
+  const ch = chans.length, n = chans[0].length, bpf = ch * 2, buf = new ArrayBuffer(44 + n * bpf), v = new DataView(buf);
+  const ws = (o, str) => { for (let i = 0; i < str.length; i++) v.setUint8(o + i, str.charCodeAt(i)) };
+  ws(0, 'RIFF'); v.setUint32(4, 36 + n * bpf, true); ws(8, 'WAVE'); ws(12, 'fmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, ch, true);
+  v.setUint32(24, SR, true); v.setUint32(28, SR * bpf, true); v.setUint16(32, bpf, true); v.setUint16(34, 16, true); ws(36, 'data'); v.setUint32(40, n * bpf, true);
+  for (let i = 0, o = 44; i < n; i++) for (let c = 0; c < ch; c++, o += 2) v.setInt16(o, Math.max(-1, Math.min(1, chans[c][i])) * 32767, true);
+  return URL.createObjectURL(new Blob([buf], {type: 'audio/wav'}));
+};
+const MAKE = {bell: () => renderTone('warmBell'), sonar: () => renderTone('crispSonar'), siren: () => renderTone('sirenPulse'), triple: () => renderTone('urgentTriple'), loop: renderSiren, L: () => renderTest(-1), R: () => renderTest(1), C: () => renderTest(0)};
+const pcm = {}, getPcm = k => pcm[k] || (pcm[k] = MAKE[k]());
+let ac = null, acSrc = null;
+const webAudio = (k, loop) => {
+  try {
+    const A = window.AudioContext || window.webkitAudioContext; if (!A) return;
+    ac = ac || new A(); if (ac.state === 'suspended') ac.resume();
+    const chans = getPcm(k), bufr = ac.createBuffer(chans.length, chans[0].length, SR);
+    chans.forEach((d, i) => bufr.getChannelData(i).set(d));
+    if (acSrc) try { acSrc.stop() } catch (e) {}
+    acSrc = ac.createBufferSource(); acSrc.buffer = bufr; acSrc.loop = !!loop; acSrc.connect(ac.destination); acSrc.start();
+  } catch (e) {}
+};
+let looping = false;
+const play = (k, loop = false) => {
+  looping = loop;
+  try {
+    const url = wavCache[k] || (wavCache[k] = wavUrl(getPcm(k)));
+    player.pause(); player.loop = loop; player.src = url; player.volume = 1;
+    const pr = player.play(); if (pr && pr.catch) pr.catch(() => webAudio(k, loop));
+  } catch (e) { webAudio(k, loop) }
+};
+const stopLoop = () => { if (!looping) return; looping = false; player.pause(); player.loop = false; if (acSrc) try { acSrc.stop() } catch (e) {} };
+const sfx = k => play(k);
+const alertSfx = k => { if (soundOn && !document.hidden) sfx(k) };
+const CHIMES = [['Warm Bell', 'Calm heads-up', 'bell'], ['Crisp Sonar', 'Clean ping', 'sonar'], ['Siren Pulse', 'Rising urgency', 'siren'], ['Urgent Triple', 'Hard to ignore', 'triple']];
+$('#chimes').innerHTML = CHIMES.map((c, i) => `<button class="chime" data-c="${i}"><b>${c[0]}</b><small>${c[1]}</small></button>`).join('');
+$$('.chime').forEach(b => b.addEventListener('click', () => { sfx(CHIMES[+b.dataset.c][2]); b.classList.remove('ring'); void b.offsetWidth; b.classList.add('ring'); pulse(.6) }));
+const paintSnd = () => $$('[data-snd]').forEach(b => { b.setAttribute('aria-pressed', soundOn); b.querySelector('span').textContent = soundOn ? 'Sound on' : 'Sound off' });
+document.addEventListener('click', e => { const b = e.target.closest('[data-snd]'); if (!b) return; soundOn = !soundOn; try { store && store.setItem('sh-sound', soundOn ? '1' : '0') } catch (er) {} paintSnd(); if (soundOn) { if (lastBs === 'crit' || lastBs === 'lock') play('loop', true); else sfx('sonar') } else stopLoop() });
+
+/* ===== WebGL hero: sound waves ===== */
+const cv = $('#fx');
+let gl = null, U = {}, pulseT = -10, pulseA = 0, emit = [.32, .05], target = [.32, .05], tStart = performance.now(), heroVisible = true;
+try { gl = cv.getContext('webgl', {antialias: false, alpha: false}) } catch (e) {}
+const pulse = a => { pulseT = (performance.now() - tStart) / 1000; pulseA = a; if (RM) drawFx() };
+if (gl) {
+  const vs = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+  const fs = `precision mediump float;
+uniform vec2 r;uniform float t;uniform vec2 m;uniform float pt;uniform float pa;uniform vec3 bg,c1,c2,c3,c4;
+float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+void main(){
+ vec2 uv=(gl_FragCoord.xy-.5*r)/r.y;
+ vec2 e=m;float d=length(uv-e);
+ vec3 col=bg;
+ float aur=sin(uv.x*2.4+t*.22+sin(uv.y*3.1-t*.17)*1.4)*.5+.5;
+ float fall=smoothstep(1.3,.0,length(uv-vec2(.35,.25)));
+ col=mix(col,c3,.22*aur*fall);
+ col=mix(col,c1,.10*(1.-aur)*smoothstep(1.4,0.,length(uv-vec2(-.5,-.1))));
+ float rings=pow(sin(d*34.-t*2.6)*.5+.5,6.)*exp(-d*2.4);
+ col+=c1*rings*.42;
+ float age=t-pt;
+ if(age>0.&&age<3.2){float R=age*.75;float w=exp(-abs(d-R)*(28.-age*5.))*(1.-age/3.2)*pa;col+=c2*w*1.1;float R2=R*.72;col+=c4*exp(-abs(d-R2)*36.)*(1.-age/3.2)*pa*.5;}
+ if(uv.y<-.05){float y=-uv.y+.02;float z=.32/y;float gx=abs(fract(uv.x*z*1.4)-.5);float gz=abs(fract(z*1.2-t*.35)-.5);
+  float g=max(smoothstep(.47,.5,gx),smoothstep(.46,.5,gz));col+=c3*g*.32*smoothstep(.05,.6,y)*(1.-smoothstep(.0,1.,length(uv.x)/1.6));}
+ col+=(h(gl_FragCoord.xy+t)-.5)*.025;
+ gl_FragColor=vec4(col,1.);
+}`;
+  const sh = (t, s) => { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); return gl.getShaderParameter(o, gl.COMPILE_STATUS) ? o : null };
+  const v = sh(gl.VERTEX_SHADER, vs), f = sh(gl.FRAGMENT_SHADER, fs);
+  if (v && f) {
+    const pr = gl.createProgram(); gl.attachShader(pr, v); gl.attachShader(pr, f); gl.linkProgram(pr);
+    if (gl.getProgramParameter(pr, gl.LINK_STATUS)) {
+      gl.useProgram(pr);
+      const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+      const loc = gl.getAttribLocation(pr, 'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+      ['r', 't', 'm', 'pt', 'pa', 'bg', 'c1', 'c2', 'c3', 'c4'].forEach(k => U[k] = gl.getUniformLocation(pr, k));
+    } else gl = null;
+  } else gl = null;
+}
+function sizeFx() { if (!gl) return; const d = Math.min(devicePixelRatio || 1, 1.5), w = cv.clientWidth, h = cv.clientHeight; cv.width = Math.max(1, w * d | 0); cv.height = Math.max(1, h * d | 0); gl.viewport(0, 0, cv.width, cv.height) }
+function drawFx() {
+  if (!gl) return;
+  const t = RM ? 4 : (performance.now() - tStart) / 1000;
+  emit[0] += (target[0] - emit[0]) * .05; emit[1] += (target[1] - emit[1]) * .05;
+  gl.uniform2f(U.r, cv.width, cv.height); gl.uniform1f(U.t, t); gl.uniform2f(U.m, emit[0], emit[1]);
+  gl.uniform1f(U.pt, RM ? 3.4 : pulseT); gl.uniform1f(U.pa, pulseA);
+  gl.uniform3fv(U.bg, rgb(cssv('bg'))); gl.uniform3fv(U.c1, rgb(cssv('cy'))); gl.uniform3fv(U.c2, rgb(cssv('sr'))); gl.uniform3fv(U.c3, rgb(cssv('pl'))); gl.uniform3fv(U.c4, rgb(cssv('vt')));
+  gl.drawArrays(gl.TRIANGLES, 0, 3);
+}
+const fxRO = new ResizeObserver(() => { sizeFx(); drawFx() }); fxRO.observe(cv);
+const loop = () => { if (heroVisible && !document.hidden) drawFx(); requestAnimationFrame(loop) };
+if (gl && !RM) requestAnimationFrame(loop);
+const hero = $('.hero');
+hero.addEventListener('pointermove', e => { const r = cv.getBoundingClientRect(); target = [((e.clientX - r.left) - r.width / 2) / r.height, -((e.clientY - r.top) - r.height / 2) / r.height] });
+hero.addEventListener('pointerleave', () => target = [.32, .05]);
+new MutationObserver(() => { if (RM) drawFx() }).observe(root, {attributes: true, attributeFilter: ['style']});
+
+/* hold to scream */
+const hold = $('#hold'), holdc = $('#holdc'), mac = $('#mac');
+let holdStart = 0, holdRaf = 0;
+const holdTick = () => { const k = Math.min(1, (performance.now() - holdStart) / 1200); holdc.style.strokeDashoffset = 88 - 88 * k; mac.style.transform = k > .3 && !RM ? `translate(${(Math.random() - .5) * k * 4}px,${(Math.random() - .5) * k * 3}px)` : ''; holdRaf = requestAnimationFrame(holdTick) };
+const holdOn = e => { if (holdStart) return; e.preventDefault(); holdStart = performance.now(); holdRaf = requestAnimationFrame(holdTick) };
+const holdOff = () => { if (!holdStart) return; cancelAnimationFrame(holdRaf); const k = Math.max(.25, Math.min(1, (performance.now() - holdStart) / 1200)); holdStart = 0; holdc.style.strokeDashoffset = 88; mac.style.transform = ''; pulse(k); stopLoop(); sfx(k > .6 ? 'siren' : 'triple'); if (k > .9 && !RM) { mac.classList.remove('shake'); void mac.offsetWidth; mac.classList.add('shake') } };
+hold.addEventListener('pointerdown', holdOn); addEventListener('pointerup', holdOff); addEventListener('pointercancel', holdOff);
+hold.addEventListener('keydown', e => { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) holdOn(e) });
+hold.addEventListener('keyup', e => { if (e.key === ' ' || e.key === 'Enter') holdOff() });
+hold.addEventListener('contextmenu', e => e.preventDefault());
+
+/* ===== Clock and next round hour ===== */
+const two = n => String(n).padStart(2, '0');
+const tickClock = () => {
+  const d = new Date();
+  $('#clock').textContent = d.toLocaleTimeString([], {hour: 'numeric', minute: '2-digit'});
+  const mins = 59 - d.getMinutes(), secs = 59 - d.getSeconds();
+  $('#nexth').textContent = mins >= 1 ? `in ${mins + (secs > 30 ? 1 : 0)}m` : `in 0:${two(secs)}`;
+};
+tickClock(); setInterval(tickClock, 1000);
+
+/* ===== Hero meeting stages ===== */
+const panel = $('#panel');
+let quietStage = false, keepCd = null, stage = 0, reveal = false, stageTimer = 0, cdTimer = 0, cd = 60, pausedUntil = 0, heroInView = true;
+const DUR = [4600, 6400, 5600];
+const mtitle = () => reveal ? 'Design review · platform team' : 'Meeting';
+const renderStage = () => {
+  clearInterval(cdTimer);
+  $$('.stg').forEach((b, i) => b.setAttribute('aria-pressed', i === stage));
+  if (stage === 0) {
+    panel.className = 'panel';
+    panel.innerHTML = `<div class="ph"><span class="dot"></span>T-5 · Prep card</div><div class="pt">${mtitle()} in 5 minutes</div><div class="pd">Hides itself after 15 seconds</div><div class="pbar"><i style="animation-duration:${RM ? 0 : DUR[0]}ms"></i></div><button class="rev" data-rev>${reveal ? 'Hide details' : 'Reveal details'}</button>`;
+    if (heroInView && !quietStage) alertSfx('sonar');
+  } else if (stage === 1) {
+    cd = keepCd ?? 60; keepCd = null;
+    panel.className = 'panel';
+    const draw = () => { const k = cd / 60; panel.querySelector('#ring').style.strokeDashoffset = 151 * (1 - k); panel.querySelector('#cdn').textContent = cd === 60 ? '1:00' : `0:${two(cd)}` };
+    panel.innerHTML = `<div class="ph"><span class="dot"></span>T-1 · Stays until it starts</div><div class="cd"><svg viewBox="0 0 58 58"><circle cx="29" cy="29" r="24" fill="none" stroke="var(--ln)" stroke-width="5"/><circle id="ring" cx="29" cy="29" r="24" fill="none" stroke="var(--am)" stroke-width="5" stroke-linecap="round" stroke-dasharray="151" transform="rotate(-90 29 29)"/></svg><div><div class="pd">${mtitle()} starts in</div><b id="cdn">1:00</b></div></div><button class="rev" data-rev>${reveal ? 'Hide details' : 'Reveal details'}</button>`;
+    draw();
+    if (!RM) cdTimer = setInterval(() => { cd = Math.max(0, cd - 1); draw() }, DUR[1] / 60);
+  } else {
+    panel.className = 'panel t0';
+    panel.innerHTML = `<div class="ph"><span class="dot"></span>T-0 · Now</div><div class="pt">${reveal ? 'Design review is starting' : 'Meeting starting'}</div><div class="pd">zoom.us link found in the invite</div><div class="prow"><button class="pb go" data-act="join">Join</button><button class="pb" data-act="snooze">Snooze 60 s</button><button class="pb" data-act="silence">Silence</button></div><button class="rev" data-rev>${reveal ? 'Hide details' : 'Reveal details'}</button>`;
+    if (heroInView && !RM) pulse(.7);
+    if (heroInView && !quietStage) alertSfx('triple');
+  }
+};
+const schedule = () => { clearTimeout(stageTimer); if (RM) return; const wait = Math.max(DUR[stage], pausedUntil - Date.now()); stageTimer = setTimeout(() => { if (heroInView) { stage = (stage + 1) % 3; renderStage() } schedule() }, wait) };
+panel.addEventListener('click', e => {
+  if (e.target.closest('[data-rev]')) { reveal = !reveal; pausedUntil = Date.now() + 6000; if (stage === 1) keepCd = cd; quietStage = true; renderStage(); quietStage = false; schedule(); return }
+  const a = e.target.closest('[data-act]'); if (!a) return;
+  const msg = {join: 'Opening the meeting link…', snooze: 'Snoozed for 60 seconds', silence: 'Silenced'}[a.dataset.act];
+  panel.className = 'panel'; panel.innerHTML = `<div class="ph"><span class="dot"></span>Done</div><div class="pt">${msg}</div>`;
+  pausedUntil = Date.now() + 2600; schedule();
+});
+$$('.stg').forEach((b, i) => b.addEventListener('click', () => { stage = i; pausedUntil = Date.now() + 9000; renderStage(); schedule() }));
+stage = RM ? 2 : 0; renderStage(); schedule();
+new IntersectionObserver(es => es.forEach(e => { heroInView = heroVisible = e.isIntersecting })).observe(hero);
+
+/* ===== Battery ===== */
+const B = {v: 40, plug: false, playing: 0, real: false};
+const BST = [
+  {id: 'ok', at: 100, n: 'Quiet', c: 'var(--vt)'},
+  {id: 'warn', at: 15, n: 'Warning', c: 'var(--am)'},
+  {id: 'urg', at: 10, n: 'Urgent', c: 'var(--am)'},
+  {id: 'crit', at: 5, n: 'Siren', c: 'var(--sr)'},
+  {id: 'lock', at: 1, n: 'Lockdown', c: 'var(--sr)'}
+];
+const MSG = {
+  ok: ['All quiet', 'Above 15%, Scream Hard says nothing at all.'],
+  warn: ['15% · Find a charger soon', 'A calm warning you can snooze.'],
+  urg: ['10% · Charge now', 'More insistent, harder to miss.'],
+  crit: ['5% · Siren on, no snooze', 'A looping siren that keeps going until power arrives. It\'s on by default at this level. Turn Sound on to hear it.'],
+  lock: ['1% · Emergency lockdown', ''],
+  chg: ['Charging · alert cleared', 'Plugging in dismissed everything instantly.']
+};
+$('#btrack').innerHTML = BST.map(s => `<div data-s="${s.id}"><b>${s.at === 100 ? '>15%' : s.at + '%'}</b>${s.n}</div>`).join('');
+const bStage = () => B.plug ? 'chg' : B.v <= 1 ? 'lock' : B.v <= 5 ? 'crit' : B.v <= 10 ? 'urg' : B.v <= 15 ? 'warn' : 'ok';
+let lastBs = 'ok';
+const renderBat = () => {
+  const s = bStage(), col = s === 'chg' ? 'var(--vt)' : BST.find(x => x.id === s).c;
+  $('#bpct').textContent = B.v + '%'; $('#bpct').style.color = s === 'ok' || s === 'chg' ? 'var(--tx)' : col;
+  $('#bat').value = B.v;
+  const f = $('#bfill'); f.setAttribute('width', Math.max(2, 84 * B.v / 100)); f.setAttribute('fill', col);
+  $('#bolt').setAttribute('opacity', B.plug ? 1 : 0);
+  $$('#btrack div').forEach(d => { const on = d.dataset.s === s; d.classList.toggle('on', on); d.style.color = on ? col : '' });
+  const m = $('#bmsg'); m.className = 'bmsg' + (s === 'crit' ? ' crit' : ''); m.innerHTML = `<h3>${MSG[s][0]}</h3><p class="mu" style="margin-top:6px">${MSG[s][1]}</p>`;
+  $('#block').classList.toggle('on', s === 'lock');
+  if (s !== lastBs) { const was = lastBs; lastBs = s; if ((s === 'crit' || s === 'lock') && soundOn) { if (was !== 'crit' && was !== 'lock') play('loop', true) } else { stopLoop(); const snd = {warn: 'sonar', urg: 'triple', chg: 'bell'}[s]; if (snd) alertSfx(snd) } }
+  $('#bplug').setAttribute('aria-pressed', B.plug); $('#bplug').textContent = B.plug ? 'Unplug charger' : 'Plug in charger';
+};
+paintSnd();
+$('#bat').addEventListener('input', e => { clearInterval(B.playing); B.v = +e.target.value; B.real = false; renderBat() });
+const plug = on => { B.plug = on; B.real = false; renderBat() };
+$('#bplug').addEventListener('click', () => { clearInterval(B.playing); plug(!B.plug) });
+$('#bplug2').addEventListener('click', () => { clearInterval(B.playing); plug(true); $('#bplug').focus() });
+$('#bplay').addEventListener('click', () => {
+  clearInterval(B.playing); B.plug = false; B.v = 22; renderBat();
+  if (RM) { B.v = 1; renderBat(); return }
+  B.playing = setInterval(() => { B.v = Math.max(1, B.v - 1); renderBat(); if (B.v <= 1) clearInterval(B.playing) }, 330);
+});
+renderBat();
+document.addEventListener('visibilitychange', () => { if (document.hidden) stopLoop() });
+new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) stopLoop() })).observe($('#batcard'));
+try {
+  if (navigator.getBattery) navigator.getBattery().then(bt => {
+    const sync = () => { if (!B.real) return; B.v = Math.round(bt.level * 100); B.plug = bt.charging; renderBat() };
+    B.real = true; sync();
+    $('#blive').innerHTML = `<i></i>Started from your real battery: ${Math.round(bt.level * 100)}%${bt.charging ? ', charging' : ''}`;
+    bt.addEventListener('levelchange', sync); bt.addEventListener('chargingchange', sync);
+  }).catch(() => {});
+} catch (e) {}
+
+/* ===== Roasts (lines from the app's RoastEngine) ===== */
+const PERS = [['chef', 'Fiery chef'], ['parent', 'Disappointed parent'], ['consult', 'Corporate consultant'], ['gremlin', 'Desktop gremlin']];
+const TRIG = [['alt', 'Alt-Tab Olympics'], ['drift', 'Distraction drift'], ['slack', 'Slack spiral'], ['late', '2 AM shift']];
+const LINES = {
+  chef: {alt: '{s} window switches in 3 minutes?! You\'re not multitasking, you\'re panicking in 4K. Pick ONE window!', drift: '{m} straight minutes marinating in {t}?! Your code is rotting on the pass while you doomscroll!', slack: 'Stop plating Slack emojis! {s} context switches and you haven\'t finished a single function!', late: 'Working at {h}?! You\'re going to ship a production outage and call it \'grindset\'. Close the lid!'},
+  parent: {alt: 'Why are you clicking {s} apps like that? No wonder your sprint points are only A-minus.', drift: '{m} minutes on {t}. I\'m not angry, I\'m just deeply disappointed in your commit graph.', slack: 'Checking {a} {s} times won\'t get you promoted. Deep work gets you promoted.', late: 'It is {h}. Go to sleep! If you ruin your health fixing bugs at {h}, who will take care of you?'},
+  consult: {alt: 'Per our telemetry, {s} context switches in 3 minutes is severely diluting your Q4 throughput.', drift: 'HR would like to schedule a quick 15-minute sync regarding your {m}m investment in {t}.', slack: 'Your chat-to-code ratio ({s} switches) is tracking below peer quartile. Let\'s optimize.', late: 'Friendly reminder: {h} deployments historically correlate with 9 AM incident postmortems.'},
+  gremlin: {alt: 'bro really typed 3 characters, felt proud, and teleported straight to {t}', drift: '{m} mins deep in {t} while your compiler is crying in the corner. tragic.', slack: '{s} trips to {a} just to read \'sounds good 👍\', close it immediately', late: '2am gremlin shift detected in {a}. whatever u write at {h} will haunt u tomorrow'}
+};
+const LV = ['Level 1 · Gentle nudge', 'Level 2 · Passive-aggressive', 'Level 3 · Brutal reality check', 'Level 4 · Intervention'];
+const R = {p: 'chef', t: 'alt', lv: 0, n: 0, sw: 0, best: '', bestP: 'chef'};
+const fill = (s, x) => s.replace(/\{s\}/g, x.s).replace(/\{m\}/g, x.m).replace(/\{t\}/g, x.t).replace(/\{a\}/g, x.a).replace(/\{h\}/g, x.h);
+const chipset = (el, arr, key, on) => { el.innerHTML = arr.map(([id, n]) => `<button class="chip" data-id="${id}" aria-pressed="${R[key] === id}">${n}</button>`).join(''); el.addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; R[key] = b.dataset.id; [...el.children].forEach(c => c.setAttribute('aria-pressed', c === b)); on && on() }) };
+const roastNow = () => {
+  R.sw += 3 + (R.n % 3) * 2; R.n += 1; R.lv = Math.min(3, R.n - 1);
+  const line = fill(LINES[R.p][R.t], {s: R.sw, m: 6 + R.n * 3, t: 'YouTube', a: 'Slack', h: '2:13 AM'});
+  if (R.lv >= 2 || !R.best) { R.best = line; R.bestP = R.p }
+  const c = $('#rcard');
+  c.innerHTML = `<div class="rmeta"><span>${PERS.find(p => p[0] === R.p)[1]}</span><span>${LV[R.lv]}</span></div><div class="lv">${[0, 1, 2, 3].map(i => `<i class="${i <= R.lv ? 'on' : ''}"></i>`).join('')}</div><p class="rq">“${line}”</p><div class="rmeta"><span>Roasts survived: ${R.n}</span><span>Context switches: ${R.sw}</span></div>`;
+  c.classList.remove('in'); void c.offsetWidth; c.classList.add('in');
+  $('#receipt').innerHTML = '';
+};
+const idleCard = () => { $('#rcard').innerHTML = `<div class="rmeta"><span>Focus Sprint · 25 min</span><span>Deep work</span></div><div class="lv"><i></i><i></i><i></i><i></i></div><p class="rq" style="color:var(--mu)">You're focused. Pick a roaster, then press Get distracted.</p>` };
+chipset($('#personas'), PERS, 'p'); chipset($('#triggers'), TRIG, 't');
+$('#distract').addEventListener('click', roastNow);
+$('#endsprint').addEventListener('click', () => {
+  const score = Math.max(8, 97 - R.n * 13 - Math.floor(R.sw / 3));
+  const v = score >= 92 ? 'Monk Mode Certified' : score >= 80 ? 'Deep Work Operator' : score >= 65 ? 'Mildly Distracted Dev' : R.sw >= 25 ? 'Alt-Tab Olympian' : score >= 45 ? 'Professional Context Switcher' : score >= 25 ? 'Tab Hoarder in Denial' : 'Certified Procrastinator';
+  const q = R.best || 'Zero roasts needed. Honestly suspicious. Did you actually lock in?';
+  $('#receipt').innerHTML = `<div class="receipt"><h4>Receipt of Shame</h4><div class="c">Focus Sprint · 25 min</div><div class="r"><span>Focus score</span><span>${score}/100</span></div><div class="r"><span>Context switches</span><span>${R.sw}</span></div><div class="r"><span>Roasts survived</span><span>${R.n}</span></div><div class="q">“${q}”</div><div class="v">${v}</div></div>`;
+  R.n = 0; R.sw = 0; R.lv = 0; R.best = ''; idleCard();
+});
+idleCard();
+
+/* ===== Slack ===== */
+const SEND = [['chan', 'Channel message'], ['mention', '@mentions you'], ['dm', 'Direct message'], ['vip', 'From a VIP']];
+let sender = 'chan';
+const esc = s => s.replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const sres = $('#sres'); let sRevealed = false;
+const renderSlack = () => {
+  const raw = $('#sk').value.slice(0, 200), re = /\b(prod|down|urgent|incident)\b/gi;
+  const hits = [...new Set((raw.match(re) || []).map(w => w.toLowerCase()))];
+  const why = hits.length ? `Urgent keyword: ${hits.join(', ')}` : sender === 'mention' ? 'You were @mentioned' : sender === 'dm' ? 'Direct message' : sender === 'vip' ? 'VIP sender' : '';
+  const shown = esc(raw).replace(re, '<span class="hl">$1</span>');
+  if (!why) { sres.className = 'rc quiet'; sres.innerHTML = `<div class="rmeta"><span>#payments</span><span class="tag ok">Stays quiet</span></div><p class="mu">Regular channel chatter doesn't interrupt you.</p>`; return }
+  sres.className = 'rc';
+  sres.innerHTML = `<div class="sl"><span class="av"></span><div style="flex:1"><div class="rmeta"><span>${sender === 'dm' ? 'Direct message' : '#payments'}</span><span class="tag">${esc(why)}</span></div><p style="margin-top:8px">${sRevealed ? shown : '<span class="mu">Message hidden</span>'}</p><button class="rev" id="srev">${sRevealed ? 'Hide message' : 'Reveal message'}</button></div></div>`;
+};
+$('#senders').innerHTML = SEND.map(([id, n]) => `<button class="chip" data-id="${id}" aria-pressed="${id === sender}">${n}</button>`).join('');
+$('#senders').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; sender = b.dataset.id; $$('#senders .chip').forEach(c => c.setAttribute('aria-pressed', c === b)); renderSlack() });
+$('#sk').addEventListener('input', renderSlack);
+sres.addEventListener('click', e => { if (e.target.id === 'srev') { sRevealed = !sRevealed; renderSlack() } });
+renderSlack();
+
+/* ===== Terminal ===== */
+const tout = $('#tout'), talert = $('#talert');
+const SCRIPTS = [
+  {cmd: 'scream -- swift test', out: [['dim', 'Building for debugging...'], ['dim', 'Running 62 tests...'], ['ok', 'Test run passed after 4m 12s']], al: {t: 'swift test finished', d: 'Exit 0 · 4m 12s', b: 'Open Ghostty'}},
+  {cmd: 'claude', out: [['dim', 'Thinking...'], ['', 'Claude Code wants to run a command and is waiting for your approval.']], al: {t: 'Claude Code needs you', d: 'Notification hook', b: 'Open Terminal'}},
+  {cmd: 'scream -- ./deploy.sh --token=ghp_8fK2xQ', out: [['dim', 'Uploading build...'], ['bad', 'error: health check failed']], al: {t: 'Command failed', d: 'Exit 1 · <code>./deploy.sh --token=[REDACTED]</code>', b: 'Open Cursor', bad: 1}}
+];
+let si = 0, tTimers = [], termVisible = false, termRunning = false;
+const later = (f, ms) => tTimers.push(setTimeout(f, ms));
+const runTerm = () => {
+  tTimers.forEach(clearTimeout); tTimers = []; termRunning = true;
+  const sc = SCRIPTS[si % SCRIPTS.length]; si++;
+  talert.innerHTML = '';
+  let typed = '', lines = '';
+  const paint = caret => { tout.innerHTML = `<span class="pr">❯</span> ${esc(typed)}${caret ? '<span class="caret"></span>' : ''}${lines}` };
+  if (RM) { typed = sc.cmd; lines = sc.out.map(([c, t]) => `\n<span class="${c}">${esc(t)}</span>`).join(''); paint(false); showAl(sc); termRunning = false; return }
+  [...sc.cmd].forEach((ch, i) => later(() => { typed += ch; paint(true) }, 40 * i));
+  let t = 40 * sc.cmd.length + 300;
+  sc.out.forEach(([c, txt]) => { later(() => { lines += `\n<span class="${c}">${esc(txt)}</span>`; paint(true) }, t); t += 750 });
+  later(() => { paint(false); showAl(sc) }, t);
+  later(() => { termRunning = false; if (termVisible) runTerm() }, t + 4200);
+};
+const showAl = sc => {
+  if ($('#looking').checked) { talert.innerHTML = `<div class="tal"><div class="ph"><span class="dot" style="background:var(--mu);box-shadow:none"></span>Suppressed</div><p class="pd" style="margin-top:6px">You were already in this terminal, so Scream Hard stayed silent.</p></div>`; return }
+  const a = sc.al;
+  talert.innerHTML = `<div class="tal ${a.bad ? 'bad' : ''}"><div class="ph"><span class="dot" style="${a.bad ? 'background:var(--sr);box-shadow:0 0 12px var(--sr)' : ''}"></span>Terminal alert</div><div class="pt" style="font-size:18px">${a.t}</div><div class="pd">${a.d}</div><div class="prow"><button class="pb go">${a.b}</button><button class="pb">Dismiss</button></div></div>`;
+};
+talert.addEventListener('click', e => { if (e.target.closest('.pb')) talert.innerHTML = '' });
+new IntersectionObserver(es => es.forEach(e => { termVisible = e.isIntersecting; if (termVisible && !termRunning) runTerm() }), {threshold: .35}).observe($('.term'));
+
+/* ===== Audio Doctor ===== */
+const wave = $('#wave'); let fixed = false, wT = 0, wRaf = 0, waveVis = false;
+const drawWave = () => {
+  const d = Math.min(devicePixelRatio || 1, 2), w = wave.clientWidth, h = wave.clientHeight;
+  if (wave.width !== (w * d | 0)) { wave.width = w * d | 0; wave.height = h * d | 0 }
+  const c = wave.getContext('2d'); c.setTransform(d, 0, 0, d, 0, 0); c.clearRect(0, 0, w, h);
+  c.lineWidth = 2; c.strokeStyle = fixed ? cssv('vt') : cssv('sr'); c.beginPath();
+  for (let x = 0; x <= w; x += 2) {
+    const base = Math.sin(x / 18 + wT) * .55 + Math.sin(x / 7 - wT * 1.7) * .2;
+    const crack = fixed ? 0 : (Math.sin(x * 12.9898 + wT * 40) * 43758.5453 % 1) * (Math.sin(x / 30 + wT) > .3 ? .9 : .15);
+    const y = h / 2 + (base + crack) * h * .32; x ? c.lineTo(x, y) : c.moveTo(x, y);
+  }
+  c.stroke();
+};
+const waveLoop = () => { wT += .045; drawWave(); if (waveVis && !RM) wRaf = requestAnimationFrame(waveLoop) };
+const waveRO = new ResizeObserver(drawWave); waveRO.observe(wave);
+new IntersectionObserver(es => es.forEach(e => { waveVis = e.isIntersecting; cancelAnimationFrame(wRaf); if (waveVis) waveLoop() })).observe(wave);
+$('#flush').addEventListener('click', () => {
+  if (fixed) return; fixed = true; const b = $('#flush'); b.disabled = true; b.textContent = 'Flushing…';
+  let r = 16; const step = () => { r = Math.min(48, r + 2); ['#orate', '#irate'].forEach(s => $(s).textContent = r + ' kHz'); if (r < 48 && !RM) setTimeout(step, 30); else { ['#orate', '#irate'].forEach(s => $(s).className = 'good-c'); $('#adx').textContent = 'Stream reset to 48 kHz. Crackle gone.'; b.textContent = 'Fixed'; sfx('sonar'); drawWave() } };
+  step();
+});
+$$('[data-pan]').forEach(b => b.addEventListener('click', () => sfx(b.dataset.pan === '-1' ? 'L' : b.dataset.pan === '1' ? 'R' : 'C')));
+
+/* ===== Disk ===== */
+const DISK = [['Xcode DerivedData', 18.4], ['Package caches · Homebrew, Yarn, pip, CocoaPods, SwiftPM', 6.2], ['Trash', 3.1], ['App logs', .9]];
+const MAXD = 18.4; let freed = false;
+const renderDisk = () => {
+  $('#drows').innerHTML = DISK.map(([n, g]) => `<div class="dr"><b style="font-weight:500">${n}</b><span>${freed ? '0.0' : g.toFixed(1)} GB</span><div class="bar"><i style="width:${freed ? 0 : g / MAXD * 100}%"></i></div></div>`).join('');
+};
+const setFree = v => { $('#free').textContent = v.toFixed(1) + ' GB'; $('#free').style.color = v < 1.5 ? 'var(--sr)' : v < 5 ? 'var(--am)' : 'var(--vt)'; $('#freel').textContent = v < 5 ? 'free · below the 5 GB warning' : 'free · warning cleared' };
+renderDisk(); setFree(3.8);
+$('#clean').addEventListener('click', () => {
+  if (freed) return; freed = true; renderDisk();
+  const total = DISK.reduce((a, d) => a + d[1], 0), start = 3.8, t0 = performance.now();
+  const step = n => { const k = RM ? 1 : Math.min(1, (n - t0) / 1100); setFree(start + total * (1 - (1 - k) ** 3)); if (k < 1) requestAnimationFrame(step) };
+  requestAnimationFrame(step);
+});
+$('#dreset').addEventListener('click', () => { freed = false; renderDisk(); setFree(3.8) });
+
+/* ===== Count-up figures ===== */
+const countIO = new IntersectionObserver((es, o) => es.forEach(e => {
+  if (!e.isIntersecting) return; o.unobserve(e.target);
+  const el = e.target, n = +el.dataset.count; if (RM) return; const t0 = performance.now();
+  const f = t => { const k = Math.min(1, (t - t0) / 1200); el.textContent = Math.round(n * (1 - (1 - k) ** 3)).toLocaleString('en-US'); if (k < 1) requestAnimationFrame(f) };
+  requestAnimationFrame(f);
+}), {threshold: .6});
+$$('[data-count]').forEach(el => countIO.observe(el));
+
+/* ===== FAQ ===== */
+const FAQ = [
+  ['Does it work when my Mac is asleep or the app is closed?', 'No. Like any Mac app, it can only alert you while it is running and the Mac is awake and unlocked. When you wake or unlock, it catches up and shows only the most urgent stage that is still due.'],
+  ['Will alerts show up when I share my screen?', 'They can, because they are normal windows. Meeting titles are hidden by default, and Presentation pause in the menu bar silences everything while you present.'],
+  ['Which meeting apps get a Join button?', 'Secure https links on Zoom, Google Meet, Microsoft Teams, Webex, FaceTime, Whereby and Slack. Other events still get every stage, with Acknowledge in place of Join.'],
+  ['Does it read or change my calendar?', 'It reads the calendars you choose, 48 hours ahead, and never changes anything. Event titles, notes, attendees and links are never saved to disk.'],
+  ['Do I have to connect Slack?', 'No, Slack is optional. If you connect it, your tokens stay in the macOS Keychain and the connection goes straight from your Mac to Slack.'],
+  ['Will it get past Focus mode or mute?', 'No. It uses normal system sound, which is off by default, and it respects macOS Focus and mute.'],
+  ['Can I try it before connecting anything?', 'Yes. A 60-second demo plays every kind of alert without calendar access, tokens or permissions.'],
+  ...(isFree() ? [['Is it really free?', 'Yes, until Christmas. Download it by 25 December and it is yours for life, with every feature. After that it costs ' + SALE.price + '.']] : []),
+  ['What about iPhone, Android and Windows?', 'They are being built now and are not available yet. The Mac app is first.']
+];
+$('#faqs').innerHTML = FAQ.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+/* ===== The page's own Focus Guard: tab-away roast and idle nudge ===== */
+const toasts = $('#toasts');
+const toast = (cls, head, body, btns) => {
+  const d = document.createElement('div'); d.className = 'toast ' + cls; d.setAttribute('role', 'status');
+  d.innerHTML = `<div class="th2"><span>${head}</span><button class="x" aria-label="Dismiss">×</button></div><p>${body}</p>${btns ? `<div class="prow">${btns}</div>` : ''}`;
+  d.querySelector('.x').addEventListener('click', () => d.remove());
+  toasts.replaceChildren(d); return d;
+};
+const AWAY = {
+  chef: s => `You left for ${s} seconds. This page is RAW without you. Back on the line!`,
+  parent: s => `Gone ${s} seconds. I'm not angry, I'm just disappointed in your tab bar.`,
+  consult: s => `Noting a ${s}-second context switch away from this page. Let's realign.`,
+  gremlin: s => `bro left for ${s} secs and came back like nothing happened 💀`
+};
+let leftAt = 0, awayN = 0;
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { leftAt = Date.now(); return }
+  const s = Math.round((Date.now() - leftAt) / 1000);
+  if (!leftAt || s < 4) return;
+  awayN++;
+  toast(awayN > 1 ? 's2' : '', `Distraction Guard · you switched tabs`, AWAY[R.p](s), '<button class="pb" data-x>Fair</button>').querySelector('[data-x]').addEventListener('click', e => e.target.closest('.toast').remove());
+});
+let idleT = 0, idleStage = 0, nudgeOff = false;
+const IDLE = [35000, 30000, 30000];
+const IDLES = [
+  ['', 'Stage 1 of 3 · Gentle', 'Still there? This is how a Scream Hard alert starts: small and polite.'],
+  ['s2', 'Stage 2 of 3 · Firmer', 'Ignored the first one. So would a real meeting alert, and it would get a little louder.'],
+  ['s3', 'Stage 3 of 3 · Can\'t miss', 'This is the T-0 moment. In the app, a Join button would be right here.']
+];
+const armIdle = () => { clearTimeout(idleT); if (nudgeOff || idleStage >= 3) return; idleT = setTimeout(() => {
+  const [c, h, b] = IDLES[idleStage++];
+  const t = toast(c, h, b, '<button class="pb go" data-here>I\'m here</button><button class="pb" data-off>Stop nudging</button>');
+  t.querySelector('[data-here]').addEventListener('click', () => { t.remove(); idleStage = 0; armIdle() });
+  t.querySelector('[data-off]').addEventListener('click', () => { t.remove(); nudgeOff = true; clearTimeout(idleT) });
+  armIdle();
+}, IDLE[idleStage]) };
+['pointermove', 'keydown', 'scroll', 'touchstart'].forEach(ev => addEventListener(ev, () => { if (idleStage > 0 && idleStage < 3) { idleStage = 0; const t = toasts.querySelector('.toast'); if (t && /Stage/.test(t.textContent)) t.remove() } if (idleStage < 3) armIdle() }, {passive: true}));
+armIdle();
+}
+</script>
+</body>
+</html>
