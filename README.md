@@ -8,7 +8,9 @@
 
 **Free for life if you download it by 25 December.** After that it's $19.
 
-<sub>macOS 14 Sonoma or later · no account · no telemetry</sub>
+<sub>Version 1.0.0 · macOS 14 Sonoma or later · Apple silicon and Intel · no account · no telemetry</sub>
+
+<sub><a href="https://claude.ai/artifact/KXmPjXzRk462LFfEhhLZ5m">Visit the website</a></sub>
 
 </div>
 
@@ -87,6 +89,8 @@ Every rule about what to show and when lives in a pure, Foundation-only Swift co
 2. Open it. It's signed with a Developer ID and notarized by Apple, so it opens like any other Mac app.
 3. Look for the new icon in your menu bar. A 60-second demo plays every kind of alert before you connect anything.
 
+Want to check the download first? Run `shasum -a 256 ~/Downloads/ScreamHard.dmg` in Terminal. The result should match [ScreamHard.dmg.sha256](ScreamHard.dmg.sha256).
+
 <br>
 
 ## Set up
@@ -99,6 +103,14 @@ The welcome flow takes about two minutes. Everything after step 2 is optional, a
 4. **Slack:** in **Settings › Slack**, paste your Slack app's token (`xapp-…`) and press **Connect Slack**. The steps for making that Slack app are right there on the screen. Tokens stay in your macOS Keychain.
 5. **Focus Sprints:** in **Settings › Focus**, press **Start 25m Sprint**. Drift off and the roasts begin, and finishing gets you the receipt.
 6. **Launch at login:** turn it on in **Settings › Privacy**. It's off by default.
+
+<br>
+
+## Uninstall
+
+1. Quit it from the menu bar with **Quit** (<kbd>⌘</kbd> <kbd>Q</kbd>).
+2. Drag **Scream Hard** from **Applications** to the Trash.
+3. If you pasted a terminal snippet, delete it from `~/.zshrc`, `~/.claude/settings.json` or `~/.cursor/hooks.json`.
 
 <br>
 
