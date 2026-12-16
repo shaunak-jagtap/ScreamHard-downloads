@@ -10,7 +10,7 @@
 
 <sub>Version 1.0.0 · macOS 14 Sonoma or later · Apple silicon and Intel · no account · no telemetry</sub>
 
-<sub><a href="https://claude.ai/artifact/KXmPjXzRk462LFfEhhLZ5m">Visit the website</a></sub>
+<sub><a href="https://screamhard.app/">Visit the website</a></sub>
 
 </div>
 
